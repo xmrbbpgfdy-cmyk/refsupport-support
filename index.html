@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="light dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; connect-src 'self' https://ref-support.goatcounter.com; style-src 'self'; img-src 'self' data: https://ref-support.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Support · RefSupport</title>
-  <link rel="stylesheet" href="styles.css?v=20261017a">
+  <link rel="stylesheet" href="styles.css?v=20261211a">
   <link rel="icon" type="image/png" href="images/app-icon-64.png">
   <link rel="apple-touch-icon" href="images/app-icon-180.png">
   <link rel="alternate" hreflang="en" href="en/index.html">
@@ -47,15 +47,12 @@
     </section>
 
     <section class="notice release-summary" aria-labelledby="latest-version">
-      <h2 id="latest-version">Neu in Version 1.9.3</h2>
-      <p class="meta"><time datetime="2026-11-02">2. November 2026</time> · Build 21 · iOS und macOS</p>
+      <h2 id="latest-version">Neu in Version 1.9.4</h2>
+      <p class="meta"><time datetime="2026-11-21">21. November 2026</time> · Build 26 · iOS und macOS</p>
       <ul>
-        <li>Sportlounge-Upload: Videozeit zuerst in Videoname und Beschreibung.</li>
-        <li>handball.net: Spielplan bis Saisonende und Hinweis bei begrenzten Abrufen.</li>
-        <li>iPad-Notizen: Vollbild-Editor, eingepasste Handschrift und kompakte Karten.</li>
-        <li>Speicherfehler mit erneutem Versuch; iCloud erhält Delegierten-Ereignisse desselben Spieldurchlaufs und sichert nicht abgeglichene Änderungen vor dem Überschreiben.</li>
-        <li>Kaderbearbeitung direkt für die gewählte Mannschaft, ohne zusätzliche Spielerüberschrift; Szenen ohne Sportlounge-Link nach Spielzeit sortiert.</li>
-        <li>Mac: Kein Absturz mehr beim Öffnen von „Meine Daten“.</li>
+        <li>Handball360: Eigene Ansetzungen direkt in der App mit Logos, Schiedsrichterfotos und getrennten Angaben für Zeitnehmer und Sekretär importieren.</li>
+        <li>Aufstellungen direkt im Delegierten-Kader, auch beim erneuten Import; Hinweis bei nicht geladener Aufstellung.</li>
+        <li>macOS 14: Dialoge und Analyse-Popover wieder vollständig sichtbar.</li>
       </ul>
       <p><a href="changelog.html">Alle Änderungen</a></p>
     </section>
@@ -63,7 +60,7 @@
     <section class="cards" aria-label="Funktionsübersicht">
       <article class="card">
         <h2>Vorbereiten</h2>
-        <p>Spiele aus Ligen und Pokalen bundesweit über handball.net sowie aus HVNB und seinen Regionen über nuLiga importieren, Mannschaften und Kader erfassen und eigene Dokumente offline bereithalten.</p>
+        <p>Spiele aus Ligen und Pokalen bundesweit über handball.net sowie aus HVNB und seinen Regionen über nuLiga und eigene Ansetzungen aus Handball360 importieren, Mannschaften und Kader erfassen und eigene Dokumente offline bereithalten.</p>
       </article>
       <article class="card">
         <h2>Begleiten</h2>
@@ -77,19 +74,42 @@
 
     <section class="videos" id="videos" aria-labelledby="videos-title">
       <h2 id="videos-title">RefSupport in Aktion</h2>
-      <p class="section-lead">Vier kurze Videos zeigen die App Schritt für Schritt – mit echten Bildschirmen und erfundenen Beispieldaten. Alle Videos sind ohne Ton.</p>
+      <p class="section-lead">Fünf kurze Videos zeigen die App Schritt für Schritt – mit echten Bildschirmen und erfundenen Beispieldaten. Alle Videos sind ohne Ton.</p>
       <div class="video-tabs">
-        <input type="radio" name="video-tab" id="vt-coaching" checked>
+        <input type="radio" name="video-tab" id="vt-bogen" checked>
+        <input type="radio" name="video-tab" id="vt-coaching">
         <input type="radio" name="video-tab" id="vt-delegierte">
         <input type="radio" name="video-tab" id="vt-analyse-mac">
         <input type="radio" name="video-tab" id="vt-produktvideo">
         <div class="tab-bar" role="group" aria-label="Video auswählen">
+          <label for="vt-bogen"><span class="tab-name">Beobachtungsbogen</span><span class="tab-meta">iPad · 0:43 · neu</span></label>
           <label for="vt-coaching"><span class="tab-name">Coaching</span><span class="tab-meta">iPad · 0:51</span></label>
           <label for="vt-delegierte"><span class="tab-name">Delegierte</span><span class="tab-meta">iPad · 1:12</span></label>
           <label for="vt-analyse-mac"><span class="tab-name">Analyse</span><span class="tab-meta">Mac · 0:38</span></label>
           <label for="vt-produktvideo"><span class="tab-name">Überblick</span><span class="tab-meta">iPad · 0:40</span></label>
         </div>
         <div class="video-panels">
+          <article class="video-panel" id="vp-bogen">
+            <div class="video-frame">
+              <video controls playsinline preload="none" width="1920" height="1080" poster="media/refsupport-beobachtungsbogen-poster.jpg">
+                <source src="media/refsupport-beobachtungsbogen.mp4" type="video/mp4">
+                <a href="media/refsupport-beobachtungsbogen.mp4">Video herunterladen (MP4)</a>
+              </video>
+            </div>
+            <div class="video-info">
+              <p class="video-badge">iPad · 0:43 min · Neu in 1.9.4</p>
+              <h3>Beobachtungsbogen</h3>
+              <p>Direkt nach dem Spiel den Bogen ausfüllen: Zu jedem Kriterium siehst du deine Szenen zusammengefasst, vergibst die Punkte per Tipp und hast die Gesamtpunktzahl immer im Blick.</p>
+              <ul class="checks">
+                <li>Szenen je Kriterium A1–B4: richtig/falsch gegeben bzw. nicht gegeben, unklar</li>
+                <li>Punkte per Tipp, Mängelhauptgruppe und ursächlicher Fehler zum Antippen</li>
+                <li>Rückseite mit Stärken, Schwächen und weiteren Hinweisen</li>
+                <li>Texte einzeln fürs Online-Formular kopieren, Beobachterbericht als Excel (.xlsx)</li>
+                <li>Checkliste in der Spielübersicht: Gespräch geführt, online eingetragen, abgerechnet</li>
+                <li>Auch auf dem iPhone nach Spielende verfügbar</li>
+              </ul>
+            </div>
+          </article>
           <article class="video-panel" id="vp-coaching">
             <div class="video-frame">
               <video controls playsinline preload="none" width="1920" height="1080" poster="media/refsupport-coaching-poster.jpg">
@@ -212,7 +232,7 @@
         </details>
         <details>
           <summary>Wie importiere ich ein Spiel?</summary>
-          <p>Wähle „Aus Liga importieren“: Über „Meine Ligen“, „Bundesweit“ oder „Weitere Ligen“ findest du Wettbewerbe auf handball.net sowie HVNB und seine Regionen direkt aus nuLiga. Du kannst Ligen durchsuchen oder per Link hinzufügen. Die Saison wird automatisch gewählt. Alternativ legst du ein Spiel manuell an oder öffnest eine geteilte <code>.refsupportgame</code>-Datei. Geladene Ansetzungen bleiben offline verfügbar. <a href="anleitung.html#spiel-anlegen">Zum Ablauf in der Anleitung</a></p>
+          <p>Wähle „Aus Liga importieren“: Über „Meine Ligen“, „Bundesweit“ oder „Weitere Ligen“ findest du Wettbewerbe auf handball.net sowie HVNB und seine Regionen direkt aus nuLiga. Du kannst Ligen durchsuchen oder per Link hinzufügen. Die Saison wird automatisch gewählt. Im Reiter „Handball360“ unter „Neues Spiel“ meldest du dich an und importierst deine eigenen Ansetzungen samt Aufstellungen für den Delegierten-Kader. Alternativ legst du ein Spiel manuell an oder öffnest eine geteilte <code>.refsupportgame</code>-Datei. Geladene Ansetzungen bleiben offline verfügbar. <a href="anleitung.html#spiel-anlegen">Zum Ablauf in der Anleitung</a></p>
         </details>
         <details>
           <summary>Wie funktioniert der Kamera- und Fotoimport?</summary>

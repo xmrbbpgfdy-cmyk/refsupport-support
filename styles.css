@@ -430,7 +430,7 @@ details,
 
 .tab-bar {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 0.4rem;
   padding: 0.35rem;
   background: var(--surface-soft);
@@ -461,6 +461,7 @@ details,
   font-size: 0.8rem;
 }
 
+#vt-bogen:checked ~ .tab-bar label[for="vt-bogen"],
 #vt-coaching:checked ~ .tab-bar label[for="vt-coaching"],
 #vt-delegierte:checked ~ .tab-bar label[for="vt-delegierte"],
 #vt-analyse-mac:checked ~ .tab-bar label[for="vt-analyse-mac"],
@@ -469,6 +470,7 @@ details,
   box-shadow: var(--shadow-sm);
 }
 
+#vt-bogen:checked ~ .tab-bar label[for="vt-bogen"] .tab-name,
 #vt-coaching:checked ~ .tab-bar label[for="vt-coaching"] .tab-name,
 #vt-delegierte:checked ~ .tab-bar label[for="vt-delegierte"] .tab-name,
 #vt-analyse-mac:checked ~ .tab-bar label[for="vt-analyse-mac"] .tab-name,
@@ -476,6 +478,7 @@ details,
   color: var(--accent);
 }
 
+#vt-bogen:focus-visible ~ .tab-bar label[for="vt-bogen"],
 #vt-coaching:focus-visible ~ .tab-bar label[for="vt-coaching"],
 #vt-delegierte:focus-visible ~ .tab-bar label[for="vt-delegierte"],
 #vt-analyse-mac:focus-visible ~ .tab-bar label[for="vt-analyse-mac"],
@@ -492,6 +495,7 @@ details,
   margin-top: clamp(0.9rem, 2.5vw, 1.5rem);
 }
 
+#vt-bogen:checked ~ .video-panels #vp-bogen,
 #vt-coaching:checked ~ .video-panels #vp-coaching,
 #vt-delegierte:checked ~ .video-panels #vp-delegierte,
 #vt-analyse-mac:checked ~ .video-panels #vp-analyse-mac,

@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="light dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; connect-src 'self' https://ref-support.goatcounter.com; style-src 'self'; img-src 'self' data: https://ref-support.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Support · RefSupport</title>
-  <link rel="stylesheet" href="../styles.css?v=20261017a">
+  <link rel="stylesheet" href="../styles.css?v=20261211a">
   <link rel="icon" type="image/png" href="../images/app-icon-64.png">
   <link rel="apple-touch-icon" href="../images/app-icon-180.png">
   <link rel="alternate" hreflang="de" href="../index.html">
@@ -47,15 +47,12 @@
     </section>
 
     <section class="notice release-summary" aria-labelledby="latest-version">
-      <h2 id="latest-version">New in version 1.9.3</h2>
-      <p class="meta"><time datetime="2026-11-02">2 November 2026</time> · Build 21 · iOS and macOS</p>
+      <h2 id="latest-version">New in version 1.9.4</h2>
+      <p class="meta"><time datetime="2026-11-21">21 November 2026</time> · Build 26 · iOS and macOS</p>
       <ul>
-        <li>Sportlounge upload: video time first in the video name and description.</li>
-        <li>handball.net: schedules up to the end of the season and a notice when requests are limited.</li>
-        <li>iPad notes: full-screen editor, handwriting fitted for display and compact cards.</li>
-        <li>Save errors with a retry option; iCloud preserves delegate events from the same match run and backs up unsynced changes before overwriting them.</li>
-        <li>Roster editing opens the selected team, without the extra player heading; scenes without a Sportlounge link sorted by match time.</li>
-        <li>Mac: no more crash when opening “My Data”.</li>
+        <li>Handball360: import your own appointments directly in the app with logos, referee photos and separate details for timekeeper and scorekeeper.</li>
+        <li>Lineups added directly to the delegate rosters, including on reimport; a notice if a lineup could not be loaded.</li>
+        <li>macOS 14: dialogs and analysis popovers displayed in full again.</li>
       </ul>
       <p><a href="changelog.html">All changes</a></p>
     </section>
@@ -63,7 +60,7 @@
     <section class="cards" aria-label="Feature overview">
       <article class="card">
         <h2>Prepare</h2>
-        <p>Import league and cup matches nationwide via handball.net and from HVNB and its regions via nuLiga, capture teams and rosters, and keep your own documents available offline.</p>
+        <p>Import league and cup matches nationwide via handball.net, from HVNB and its regions via nuLiga, and your own appointments from Handball360, capture teams and rosters, and keep your own documents available offline.</p>
       </article>
       <article class="card">
         <h2>Officiate</h2>
@@ -77,19 +74,42 @@
 
     <section class="videos" id="videos" aria-labelledby="videos-title">
       <h2 id="videos-title">RefSupport in action</h2>
-      <p class="section-lead">Four short videos walk through the app step by step, using real screens and fictional sample data. All videos are silent; on-screen text is in German.</p>
+      <p class="section-lead">Five short videos walk through the app step by step, using real screens and fictional sample data. All videos are silent; on-screen text is in German.</p>
       <div class="video-tabs">
-        <input type="radio" name="video-tab" id="vt-coaching" checked>
+        <input type="radio" name="video-tab" id="vt-bogen" checked>
+        <input type="radio" name="video-tab" id="vt-coaching">
         <input type="radio" name="video-tab" id="vt-delegierte">
         <input type="radio" name="video-tab" id="vt-analyse-mac">
         <input type="radio" name="video-tab" id="vt-produktvideo">
         <div class="tab-bar" role="group" aria-label="Choose a video">
+          <label for="vt-bogen"><span class="tab-name">Observation sheet</span><span class="tab-meta">iPad · 0:43 · new</span></label>
           <label for="vt-coaching"><span class="tab-name">Coaching</span><span class="tab-meta">iPad · 0:51</span></label>
           <label for="vt-delegierte"><span class="tab-name">Delegates</span><span class="tab-meta">iPad · 1:12</span></label>
           <label for="vt-analyse-mac"><span class="tab-name">Analysis</span><span class="tab-meta">Mac · 0:38</span></label>
           <label for="vt-produktvideo"><span class="tab-name">Overview</span><span class="tab-meta">iPad · 0:40</span></label>
         </div>
         <div class="video-panels">
+          <article class="video-panel" id="vp-bogen">
+            <div class="video-frame">
+              <video controls playsinline preload="none" width="1920" height="1080" poster="../media/refsupport-beobachtungsbogen-poster.jpg">
+                <source src="../media/refsupport-beobachtungsbogen.mp4" type="video/mp4">
+                <a href="../media/refsupport-beobachtungsbogen.mp4">Download video (MP4)</a>
+              </video>
+            </div>
+            <div class="video-info">
+              <p class="video-badge">iPad · 0:43 min · New in 1.9.4</p>
+              <h3>Observation sheet</h3>
+              <p>Fill in the observation sheet right after the match: for every criterion you see a summary of your scenes, award points with a tap and always keep an eye on the total score.</p>
+              <ul class="checks">
+                <li>Scenes per criterion A1–B4: correctly or wrongly given/not given, unclear</li>
+                <li>Points with a tap; main defect group and underlying error selectable with a tap</li>
+                <li>Back page with strengths, weaknesses and further notes</li>
+                <li>Copy each text for the online form, observer report as Excel (.xlsx)</li>
+                <li>Checklist in the game overview: debrief held, entered online, invoiced</li>
+                <li>Also available on iPhone after the final whistle</li>
+              </ul>
+            </div>
+          </article>
           <article class="video-panel" id="vp-coaching">
             <div class="video-frame">
               <video controls playsinline preload="none" width="1920" height="1080" poster="../media/refsupport-coaching-poster.jpg">
@@ -212,7 +232,7 @@
         </details>
         <details>
           <summary>How do I import a match?</summary>
-          <p>Choose “Aus Liga importieren” (Import from league): “Meine Ligen” (My leagues), “Bundesweit” (Nationwide) or “Weitere Ligen” (More leagues) lead to competitions on handball.net and to HVNB and its regions directly from nuLiga. Browse leagues or add one by link. The season is selected automatically. You can also create a match manually or open a shared <code>.refsupportgame</code> file. Downloaded fixtures remain available offline. <a href="guide.html#create-match">See the steps in the guide</a></p>
+          <p>Choose “Aus Liga importieren” (Import from league): “Meine Ligen” (My leagues), “Bundesweit” (Nationwide) or “Weitere Ligen” (More leagues) lead to competitions on handball.net and to HVNB and its regions directly from nuLiga. Browse leagues or add one by link. The season is selected automatically. In the “Handball360” tab under “Neues Spiel” (New match), sign in and import your own appointments with lineups for the delegate rosters. You can also create a match manually or open a shared <code>.refsupportgame</code> file. Downloaded fixtures remain available offline. <a href="guide.html#create-match">See the steps in the guide</a></p>
         </details>
         <details>
           <summary>How does camera and photo import work?</summary>
