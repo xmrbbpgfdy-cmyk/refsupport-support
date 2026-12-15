@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="light dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; connect-src 'self' https://ref-support.goatcounter.com; style-src 'self'; img-src 'self' data: https://ref-support.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Support · RefSupport</title>
-  <link rel="stylesheet" href="styles.css?v=20261211a">
+  <link rel="stylesheet" href="styles.css?v=20261215a">
   <link rel="icon" type="image/png" href="images/app-icon-64.png">
   <link rel="apple-touch-icon" href="images/app-icon-180.png">
   <link rel="alternate" hreflang="en" href="en/index.html">
@@ -33,17 +33,24 @@
   </header>
 
   <main id="inhalt" class="page">
-    <section class="hero">
-      <img class="hero-icon" src="images/app-icon-320.png" alt="App-Icon von RefSupport" width="104" height="104">
-      <p class="eyebrow">Aus der Praxis für die Praxis</p>
-      <h1>Unterstützung für deinen Spieltag</h1>
-      <p class="lead">RefSupport unterstützt Schiedsrichtercoaches und technische Delegierte bei Handballspielen: Spiele vorbereiten, Spielzeit und Ereignisse dokumentieren, Beobachtungen und Analysen festhalten sowie Berichte und Abrechnungen exportieren.</p>
-      <p class="hero-claim"><strong>Im Einsatz von der ersten Liga bis zum Breitensport.</strong> Entwickelt aus der Praxis am Spieltag, für die Praxis am Spieltag.</p>
-      <div class="hero-actions">
-        <a class="button" href="anleitung.html">Anleitung für den Einstieg</a>
-        <a class="button secondary" href="#videos">Videos ansehen</a>
-        <a class="button secondary" href="#faq">Häufige Fragen</a>
+    <section class="hero hero--device">
+      <div class="hero-text">
+        <p class="eyebrow hero-eyebrow"><img src="images/app-icon-64.png" alt="" width="28" height="28">Aus der Praxis für die Praxis</p>
+        <h1>Unterstützung für deinen Spieltag</h1>
+        <p class="lead">RefSupport unterstützt Schiedsrichtercoaches und technische Delegierte bei Handballspielen: Spiele vorbereiten, Spielzeit und Ereignisse dokumentieren, Beobachtungen und Analysen festhalten sowie Berichte und Abrechnungen exportieren.</p>
+        <p class="hero-claim"><strong>Im Einsatz von der ersten Liga bis zum Breitensport.</strong> Entwickelt aus der Praxis am Spieltag, für die Praxis am Spieltag.</p>
+        <div class="hero-actions">
+          <a class="button" href="anleitung.html">Anleitung für den Einstieg</a>
+          <a class="button secondary" href="#videos">Videos ansehen</a>
+          <a class="button secondary" href="#faq">Häufige Fragen</a>
+        </div>
       </div>
+      <figure class="hero-device" aria-label="RefSupport auf dem iPad">
+        <div class="ipad">
+          <img src="images/coaching-notizen.jpg" alt="Coaching-Modus auf dem iPad: Spielstand, Spieluhr, Bewertung nach Kriterien und Beobachtungen" width="1049" height="1400" fetchpriority="high">
+        </div>
+        <figcaption>Coaching-Modus am Spieltag</figcaption>
+      </figure>
     </section>
 
     <section class="notice release-summary" aria-labelledby="latest-version">
@@ -191,31 +198,89 @@
 
     <section class="screenshots" aria-labelledby="screenshots">
       <h2 id="screenshots">Einblicke in die App</h2>
-      <div class="shots">
-        <figure class="shot">
-          <a href="images/delegiertenmodus.jpg"><img src="images/delegiertenmodus.jpg" alt="Delegiertenmodus: Spieluhr, Kader und Ereignis-Timeline" width="1049" height="1400" loading="lazy"></a>
-          <figcaption>Delegiertenmodus: Spieluhr, Kader und Ereignis-Timeline</figcaption>
-        </figure>
-        <figure class="shot">
-          <a href="images/coaching-notizen.jpg"><img src="images/coaching-notizen.jpg" alt="Coaching-Modus: Beobachtungen mit Bewertung und Kriterien" width="1049" height="1400" loading="lazy"></a>
-          <figcaption>Coaching-Modus: Beobachtungen mit Bewertung und Kriterien</figcaption>
-        </figure>
-        <figure class="shot">
-          <a href="images/spieluebersicht.jpg"><img src="images/spieluebersicht.jpg" alt="Spielübersicht mit Ansetzungen und Ergebnissen" width="1049" height="1400" loading="lazy"></a>
-          <figcaption>Spielübersicht mit Ansetzungen und Ergebnissen</figcaption>
-        </figure>
-        <figure class="shot">
-          <a href="images/checklisten.jpg"><img src="images/checklisten.jpg" alt="Delegierten-Checklisten für jede Phase des Spieltags" width="1049" height="1400" loading="lazy"></a>
-          <figcaption>Delegierten-Checklisten für jede Phase des Spieltags</figcaption>
-        </figure>
-        <figure class="shot">
-          <a href="images/spielsituationen.jpg"><img src="images/spielsituationen.jpg" alt="Spielsituationen: Videobeweis, Verlängerung, 7m-Werfen" width="1049" height="1400" loading="lazy"></a>
-          <figcaption>Spielsituationen: Videobeweis, Verlängerung, 7m-Werfen</figcaption>
-        </figure>
-        <figure class="shot">
-          <a href="images/berichte-export.jpg"><img src="images/berichte-export.jpg" alt="Spielprotokoll, Analyse und Reisekostenabrechnung exportieren" width="1049" height="1400" loading="lazy"></a>
-          <figcaption>Spielprotokoll, Analyse und Reisekostenabrechnung exportieren</figcaption>
-        </figure>
+      <p class="section-lead">Neu in Version 1.9.4: der Beobachtungsbogen im Coaching-Modus.</p>
+      <div class="bento">
+        <article class="bento-tile t-bogen">
+          <div class="bento-copy">
+            <h3>Beobachtungsbogen</h3>
+            <p>Punkte per Tipp zu allen zwölf Kriterien, die Gesamtpunktzahl immer im Blick.</p>
+          </div>
+          <a class="bento-shot" href="images/beobachtungsbogen.jpg" aria-label="Screenshot vergrößern: Beobachtungsbogen">
+            <img src="images/beobachtungsbogen.jpg" alt="Beobachtungsbogen: Kriterienliste, Punktauswahl und Gesamtpunktzahl" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-crit">
+          <div class="bento-copy">
+            <h3>Bewerten nach Kriterien</h3>
+            <p>Jede Beobachtung mit Einschätzung und passendem Kriterium.</p>
+          </div>
+          <a class="bento-shot" href="images/coaching-notizen.jpg" aria-label="Screenshot vergrößern: Bewerten nach Kriterien">
+            <img src="images/coaching-notizen.jpg" alt="Ausschnitt: Bewertungsknöpfe und Kriterien" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-back">
+          <div class="bento-copy">
+            <h3>Rückseite des Bogens</h3>
+            <p>Stärken, Schwächen und Hinweise, regeltechnisch und persönlich.</p>
+          </div>
+          <a class="bento-shot" href="images/bogen-rueckseite.jpg" aria-label="Screenshot vergrößern: Rückseite des Bogens">
+            <img src="images/bogen-rueckseite.jpg" alt="Ausschnitt: Textfelder der Bogen-Rückseite" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-pen">
+          <div class="bento-copy">
+            <h3>Mit dem Apple Pencil</h3>
+            <p>Handschriftlich oder per Tastatur notieren.</p>
+          </div>
+          <a class="bento-shot" href="images/coaching-notizen.jpg" aria-label="Screenshot vergrößern: Mit dem Apple Pencil">
+            <img src="images/coaching-notizen.jpg" alt="Ausschnitt: Beobachtungen und Stiftwerkzeuge" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-coach">
+          <div class="bento-copy">
+            <h3>Stand jedes Coachings</h3>
+            <p>Gespräch, Eintrag, Abrechnung: alles abhaken.</p>
+          </div>
+          <a class="bento-shot" href="images/coaching-checkliste.jpg" aria-label="Screenshot vergrößern: Stand jedes Coachings">
+            <img src="images/coaching-checkliste.jpg" alt="Ausschnitt: Coaching-Checkliste in der Spielübersicht" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-export">
+          <div class="bento-copy">
+            <h3>Berichte exportieren</h3>
+            <p>Protokoll, Analyse und Reisekosten als PDF oder Excel.</p>
+          </div>
+          <a class="bento-shot" href="images/berichte-export.jpg" aria-label="Screenshot vergrößern: Berichte exportieren">
+            <img src="images/berichte-export.jpg" alt="Ausschnitt: Exportmenü eines Spiels" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-main">
+          <div class="bento-copy">
+            <h3>Delegiertenmodus</h3>
+            <p>Spieluhr, Kader und Ereignis-Timeline: alles vom Kampfgericht auf einem Bildschirm.</p>
+          </div>
+          <a class="bento-shot" href="images/delegiertenmodus.jpg" aria-label="Screenshot vergrößern: Delegiertenmodus">
+            <img src="images/delegiertenmodus.jpg" alt="Delegiertenmodus: Spieluhr, Kader und Ereignis-Timeline" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-clock">
+          <div class="bento-copy">
+            <h3>Spieluhr und Spielstand</h3>
+            <p>Tore, Strafen und Time-outs laufen direkt in die Timeline.</p>
+          </div>
+          <a class="bento-shot" href="images/delegiertenmodus.jpg" aria-label="Screenshot vergrößern: Spieluhr und Spielstand">
+            <img src="images/delegiertenmodus.jpg" alt="Ausschnitt: Spielstand und Spieluhr" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-check">
+          <div class="bento-copy">
+            <h3>Delegierten-Checklisten</h3>
+            <p>Für jede Phase des Spieltags.</p>
+          </div>
+          <a class="bento-shot" href="images/checklisten.jpg" aria-label="Screenshot vergrößern: Delegierten-Checklisten">
+            <img src="images/checklisten.jpg" alt="Ausschnitt: Delegierten-Checklisten" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
       </div>
     </section>
 

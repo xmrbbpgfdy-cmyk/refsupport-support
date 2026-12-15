@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="light dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://gc.zgo.at; connect-src 'self' https://ref-support.goatcounter.com; style-src 'self'; img-src 'self' data: https://ref-support.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Support · RefSupport</title>
-  <link rel="stylesheet" href="../styles.css?v=20261211a">
+  <link rel="stylesheet" href="../styles.css?v=20261215a">
   <link rel="icon" type="image/png" href="../images/app-icon-64.png">
   <link rel="apple-touch-icon" href="../images/app-icon-180.png">
   <link rel="alternate" hreflang="de" href="../index.html">
@@ -33,17 +33,24 @@
   </header>
 
   <main id="content" class="page">
-    <section class="hero">
-      <img class="hero-icon" src="../images/app-icon-320.png" alt="RefSupport app icon" width="104" height="104">
-      <p class="eyebrow">From practice, for practice</p>
-      <h1>Support for match day</h1>
-      <p class="lead">RefSupport assists referee observers and technical delegates at handball matches: prepare matches, document match time and events, capture observations and analyses, and export reports and expense claims.</p>
-      <p class="hero-claim"><strong>In use from the top division to grassroots handball.</strong> Built from match-day practice, for match-day practice.</p>
-      <div class="hero-actions">
-        <a class="button" href="guide.html">Getting-started guide</a>
-        <a class="button secondary" href="#videos">Watch the videos</a>
-        <a class="button secondary" href="#faq">Frequently asked questions</a>
+    <section class="hero hero--device">
+      <div class="hero-text">
+        <p class="eyebrow hero-eyebrow"><img src="../images/app-icon-64.png" alt="" width="28" height="28">From practice, for practice</p>
+        <h1>Support for match day</h1>
+        <p class="lead">RefSupport assists referee observers and technical delegates at handball matches: prepare matches, document match time and events, capture observations and analyses, and export reports and expense claims.</p>
+        <p class="hero-claim"><strong>In use from the top division to grassroots handball.</strong> Built from match-day practice, for match-day practice.</p>
+        <div class="hero-actions">
+          <a class="button" href="guide.html">Getting-started guide</a>
+          <a class="button secondary" href="#videos">Watch the videos</a>
+          <a class="button secondary" href="#faq">Frequently asked questions</a>
+        </div>
       </div>
+      <figure class="hero-device" aria-label="RefSupport on iPad">
+        <div class="ipad">
+          <img src="../images/coaching-notizen.jpg" alt="Coaching mode on iPad: score, match clock, rating by criteria and observations" width="1049" height="1400" fetchpriority="high">
+        </div>
+        <figcaption>Coaching mode on match day</figcaption>
+      </figure>
     </section>
 
     <section class="notice release-summary" aria-labelledby="latest-version">
@@ -191,31 +198,89 @@
 
     <section class="screenshots" aria-labelledby="screenshots">
       <h2 id="screenshots">A look inside the app</h2>
-      <div class="shots">
-        <figure class="shot">
-          <a href="../images/delegiertenmodus.jpg"><img src="../images/delegiertenmodus.jpg" alt="Delegate mode: match clock, rosters and event timeline" width="1049" height="1400" loading="lazy"></a>
-          <figcaption>Delegate mode: match clock, rosters and event timeline</figcaption>
-        </figure>
-        <figure class="shot">
-          <a href="../images/coaching-notizen.jpg"><img src="../images/coaching-notizen.jpg" alt="Coaching mode: observations with ratings and criteria" width="1049" height="1400" loading="lazy"></a>
-          <figcaption>Coaching mode: observations with ratings and criteria</figcaption>
-        </figure>
-        <figure class="shot">
-          <a href="../images/spieluebersicht.jpg"><img src="../images/spieluebersicht.jpg" alt="Match overview with appointments and results" width="1049" height="1400" loading="lazy"></a>
-          <figcaption>Match overview with appointments and results</figcaption>
-        </figure>
-        <figure class="shot">
-          <a href="../images/checklisten.jpg"><img src="../images/checklisten.jpg" alt="Delegate checklists for every phase of match day" width="1049" height="1400" loading="lazy"></a>
-          <figcaption>Delegate checklists for every phase of match day</figcaption>
-        </figure>
-        <figure class="shot">
-          <a href="../images/spielsituationen.jpg"><img src="../images/spielsituationen.jpg" alt="Match situations: video review, overtime, penalty shoot-out" width="1049" height="1400" loading="lazy"></a>
-          <figcaption>Match situations: video review, overtime, penalty shoot-out</figcaption>
-        </figure>
-        <figure class="shot">
-          <a href="../images/berichte-export.jpg"><img src="../images/berichte-export.jpg" alt="Export match report, analysis and expense claim" width="1049" height="1400" loading="lazy"></a>
-          <figcaption>Export match report, analysis and expense claim</figcaption>
-        </figure>
+      <p class="section-lead">New in version 1.9.4: the observation sheet in coaching mode.</p>
+      <div class="bento">
+        <article class="bento-tile t-bogen">
+          <div class="bento-copy">
+            <h3>Observation sheet</h3>
+            <p>Score all twelve criteria with a tap, with the total always in view.</p>
+          </div>
+          <a class="bento-shot" href="../images/beobachtungsbogen.jpg" aria-label="Enlarge screenshot: Observation sheet">
+            <img src="../images/beobachtungsbogen.jpg" alt="Observation sheet: criteria list, point selection and total score" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-crit">
+          <div class="bento-copy">
+            <h3>Rate by criteria</h3>
+            <p>Every observation with an assessment and the matching criterion.</p>
+          </div>
+          <a class="bento-shot" href="../images/coaching-notizen.jpg" aria-label="Enlarge screenshot: Rate by criteria">
+            <img src="../images/coaching-notizen.jpg" alt="Detail: rating buttons and criteria" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-back">
+          <div class="bento-copy">
+            <h3>Back of the sheet</h3>
+            <p>Strengths, weaknesses and advice, on rules and on personality.</p>
+          </div>
+          <a class="bento-shot" href="../images/bogen-rueckseite.jpg" aria-label="Enlarge screenshot: Back of the sheet">
+            <img src="../images/bogen-rueckseite.jpg" alt="Detail: text fields on the back of the sheet" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-pen">
+          <div class="bento-copy">
+            <h3>With Apple Pencil</h3>
+            <p>Take notes by hand or with the keyboard.</p>
+          </div>
+          <a class="bento-shot" href="../images/coaching-notizen.jpg" aria-label="Enlarge screenshot: With Apple Pencil">
+            <img src="../images/coaching-notizen.jpg" alt="Detail: observations and pencil tools" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-coach">
+          <div class="bento-copy">
+            <h3>Status of every coaching</h3>
+            <p>Debrief, online entry, expenses: tick them off.</p>
+          </div>
+          <a class="bento-shot" href="../images/coaching-checkliste.jpg" aria-label="Enlarge screenshot: Status of every coaching">
+            <img src="../images/coaching-checkliste.jpg" alt="Detail: coaching checklist in the match overview" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-export">
+          <div class="bento-copy">
+            <h3>Export reports</h3>
+            <p>Match report, analysis and expenses as PDF or Excel.</p>
+          </div>
+          <a class="bento-shot" href="../images/berichte-export.jpg" aria-label="Enlarge screenshot: Export reports">
+            <img src="../images/berichte-export.jpg" alt="Detail: export menu of a match" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-main">
+          <div class="bento-copy">
+            <h3>Delegate mode</h3>
+            <p>Match clock, rosters and event timeline: the whole scorer's table on one screen.</p>
+          </div>
+          <a class="bento-shot" href="../images/delegiertenmodus.jpg" aria-label="Enlarge screenshot: Delegate mode">
+            <img src="../images/delegiertenmodus.jpg" alt="Delegate mode: match clock, rosters and event timeline" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-clock">
+          <div class="bento-copy">
+            <h3>Match clock and score</h3>
+            <p>Goals, suspensions and time-outs go straight into the timeline.</p>
+          </div>
+          <a class="bento-shot" href="../images/delegiertenmodus.jpg" aria-label="Enlarge screenshot: Match clock and score">
+            <img src="../images/delegiertenmodus.jpg" alt="Detail: score and match clock" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
+        <article class="bento-tile t-check">
+          <div class="bento-copy">
+            <h3>Delegate checklists</h3>
+            <p>For every phase of match day.</p>
+          </div>
+          <a class="bento-shot" href="../images/checklisten.jpg" aria-label="Enlarge screenshot: Delegate checklists">
+            <img src="../images/checklisten.jpg" alt="Detail: delegate checklists" width="1049" height="1400" loading="lazy">
+          </a>
+        </article>
       </div>
     </section>
 
