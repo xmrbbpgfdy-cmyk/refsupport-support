@@ -3,11 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="RefSupport: from practice, for practice, used from the top division to grassroots handball. Support, guide and frequently asked questions.">
+  <meta name="description" content="RefSupport is the handball app for referee coaches, observers and technical delegates: capture scenes live, review them on video, complete the observation sheet and export the report. For iPad, iPhone and Mac.">
   <meta name="color-scheme" content="light dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' https://ref-support.goatcounter.com; style-src 'self'; img-src 'self' data: https://ref-support.goatcounter.com; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
-  <title>Support · RefSupport</title>
-  <link rel="stylesheet" href="../styles.css?v=20261215a">
+  <title>RefSupport · App for handball referee coaching and delegates</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RefSupport · App for handball referee coaching and delegates">
+  <meta property="og:description" content="RefSupport is the handball app for referee coaches, observers and technical delegates: capture scenes live, review them on video, complete the observation sheet and export the report. For iPad, iPhone and Mac.">
+  <meta property="og:url" content="https://ref-support.de/en/index.html">
+  <meta property="og:image" content="https://ref-support.de/images/vorschau.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../styles.css?v=20261220a">
   <link rel="icon" type="image/png" href="../images/app-icon-64.png">
   <link rel="apple-touch-icon" href="../images/app-icon-180.png">
   <link rel="alternate" hreflang="de" href="../index.html">
@@ -18,12 +24,11 @@
     <div class="header-inner">
       <a class="brand" href="index.html"><img src="../images/app-icon-64.png" alt="" width="30" height="30">RefSupport</a>
       <nav class="site-nav" aria-label="Main navigation">
-        <a href="index.html" aria-current="page">Support</a>
+        <a href="#funktionen">Features</a>
+        <a href="#videos">Videos</a>
         <a href="guide.html">Guide</a>
         <a href="changelog.html">What’s new</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="imprint.html">Imprint</a>
+        <a href="#faq">Help</a>
       </nav>
       <nav class="language-nav" aria-label="Language">
         <a href="../index.html" lang="de">DE</a>
@@ -32,54 +37,102 @@
     </div>
   </header>
 
-  <main id="content" class="page">
-    <section class="hero hero--device">
-      <div class="hero-text">
-        <p class="eyebrow hero-eyebrow"><img src="../images/app-icon-64.png" alt="" width="28" height="28">From practice, for practice</p>
-        <h1>Support for match day</h1>
-        <p class="lead">RefSupport assists referee observers and technical delegates at handball matches: prepare matches, document match time and events, capture observations and analyses, and export reports and expense claims.</p>
-        <p class="hero-claim"><strong>In use from the top division to grassroots handball.</strong> Built from match-day practice, for match-day practice.</p>
+  <main id="content" class="home">
+    <section class="stage">
+      <div class="wrap stage-text">
+        <p class="stage-eyebrow">From practice, for practice</p>
+        <h1>See the scenes.<br>Coach better.</h1>
+        <p class="lead">The handball app for referee coaches, observers and technical delegates. From the first whistle to the finished report, on iPad, iPhone and Mac.</p>
         <div class="hero-actions">
-          <a class="button" href="guide.html">Getting-started guide</a>
+          <a class="button" href="https://apps.apple.com/app/id6801454003">Get it on the App Store</a>
           <a class="button secondary" href="#videos">Watch the videos</a>
-          <a class="button secondary" href="#faq">Frequently asked questions</a>
         </div>
+        <p class="stage-small">14-day free trial, then a yearly subscription. Terms shown in the App Store apply. The app is in German.</p>
       </div>
-      <figure class="hero-device" aria-label="RefSupport on iPad">
-        <div class="ipad">
-          <img src="../images/coaching-notizen.jpg" alt="Coaching mode on iPad: score, match clock, rating by criteria and observations" width="1049" height="1400" fetchpriority="high">
+      <div class="wrap stage-devices">
+        <div class="device device--ipad"><img src="../images/videoanalyse-ipad.jpg" alt="Video analysis on iPad: court, scene list and rating" width="1600" height="1200" fetchpriority="high"></div>
+        <div class="device device--iphone"><img src="../images/iphone-szene.jpg" alt="Capturing a scene on iPhone: match clock, rating and criteria" width="720" height="1564"></div>
+      </div>
+    </section>
+
+    <section class="wrap band" aria-labelledby="who">
+      <p class="claim">In use from the top division to grassroots handball.</p>
+      <h2 id="who">Who is RefSupport for?</h2>
+      <div class="roles">
+        <article><h3>Referee coaches</h3><p>Capture scenes with a rating and criterion, then lead the debrief with the matching video clips.</p></article>
+        <article><h3>Observers</h3><p>Award points, mark defects, write your texts and share the observer report as an Excel file.</p></article>
+        <article><h3>Technical delegates</h3><p>Keep the match clock, rosters, suspensions, team time-outs and checklists in view at the scorer’s table.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap band" aria-labelledby="funktionen">
+      <h2 id="funktionen">From the sideline to the report</h2>
+      <p class="section-lead">Three steps, one workflow. What you note on match day is already in the right place afterwards.</p>
+      <article class="feature">
+        <div class="feature-text">
+          <p class="step">1. Capture live</p>
+          <h3>Record scenes while the match is running</h3>
+          <p>Rating, criterion and comment in a few taps. The match time is always included.</p>
+          <ul class="checks"><li>Criteria A1 to B4 one tap away</li><li>Typed or handwritten with Apple Pencil</li><li>Star the scenes that matter</li></ul>
         </div>
-        <figcaption>Coaching mode on match day</figcaption>
-      </figure>
-    </section>
-
-    <section class="notice release-summary" aria-labelledby="latest-version">
-      <h2 id="latest-version">New in version 1.9.4</h2>
-      <p class="meta"><time datetime="2026-11-21">21 November 2026</time> · Build 26 · iOS and macOS</p>
-      <ul>
-        <li>Handball360: import your own appointments directly in the app with logos, referee photos and separate details for timekeeper and scorekeeper.</li>
-        <li>Lineups added directly to the delegate rosters, including on reimport; a notice if a lineup could not be loaded.</li>
-        <li>macOS 14: dialogs and analysis popovers displayed in full again.</li>
-      </ul>
-      <p><a href="changelog.html">All changes</a></p>
-    </section>
-
-    <section class="cards" aria-label="Feature overview">
-      <article class="card">
-        <h2>Prepare</h2>
-        <p>Import league and cup matches nationwide via handball.net, from HVNB and its regions via nuLiga, and your own appointments from Handball360, capture teams and rosters, and keep your own documents available offline.</p>
+        <div class="visual"><div class="device device--ipad"><img src="../images/live-coaching.jpg" alt="Coaching mode on iPad with score, match clock and criteria" width="1600" height="1200" loading="lazy"></div></div>
       </article>
-      <article class="card">
-        <h2>Officiate</h2>
-        <p>Keep the match clock, goals, penalties, team time-outs, checklists, text notes, and handwritten observations in one place.</p>
+      <article class="feature">
+        <div class="feature-text">
+          <p class="step">2. Review on video</p>
+          <h3>Tap a scene, the video jumps there</h3>
+          <p>Connect your notes with the Sportlounge video or your own video file and go through the scenes one by one.</p>
+          <ul class="checks"><li>Filter scenes by rating and category</li><li>On Mac: video in its own window, for example on a second display</li><li>Upload scenes to Sportlounge as clips</li></ul>
+        </div>
+        <div class="visual"><div class="device device--mac"><img src="../images/videoanalyse-mac.jpg" alt="Video analysis on Mac with scene list and scene details" width="1800" height="1125" loading="lazy"></div></div>
       </article>
-      <article class="card">
-        <h2>Review</h2>
-        <p>Export match reports and travel expense claims as PDF, and analyses with match details as PDF or Excel. Upload scenes as clips to Sportlounge or share a match as a RefSupport file.</p>
+      <article class="feature">
+        <div class="feature-text">
+          <p class="step">3. Sheet and report</p>
+          <h3>The observer report is ready right away</h3>
+          <p>See your scenes for every criterion, award points with a tap and keep the total score in view.</p>
+          <ul class="checks"><li>Tap to mark defects and their causes</li><li>Copy texts one by one into the online form</li><li>Save and share the report as an Excel file</li></ul>
+        </div>
+        <div class="visual visual--report"><div class="device device--ipad"><img src="../images/beobachtungsbogen-ipad.jpg" alt="Observation sheet on iPad with points and total score" width="1600" height="1200" loading="lazy"></div><div class="paper"><img src="../images/beobachterbericht.jpg" alt="Finished observer report as an Excel file" width="1000" height="1416" loading="lazy"></div></div>
       </article>
     </section>
 
-    <section class="videos" id="videos" aria-labelledby="videos-title">
+    <section class="wrap band" aria-labelledby="screenshots">
+      <h2 id="screenshots">And everything else around the match</h2>
+      <p class="section-lead">Prepare, document, claim expenses: all in one place.</p>
+      <div class="bento">
+        <article class="bento-tile t-main">
+          <div class="bento-copy"><h3>Delegate mode</h3><p>Match clock, rosters and event timeline: the whole scorer’s table on one screen.</p></div>
+          <a class="bento-shot" href="../images/delegierte-ipad.jpg" aria-label="Enlarge screenshot: Delegate mode"><img src="../images/delegierte-ipad.jpg" alt="Delegate mode" width="1600" height="1200" loading="lazy"></a>
+        </article>
+        <article class="bento-tile t-imp">
+          <div class="bento-copy"><h3>Import instead of retyping</h3><p>From the league, from Handball360 or from a file.</p></div>
+          <a class="bento-shot" href="../images/iphone-import.jpg" aria-label="Enlarge screenshot: Import instead of retyping"><img src="../images/iphone-import.jpg" alt="Import instead of retyping" width="720" height="1564" loading="lazy"></a>
+        </article>
+        <article class="bento-tile t-check">
+          <div class="bento-copy"><h3>Checklists</h3><p>For every phase of match day.</p></div>
+          <a class="bento-shot" href="../images/checkliste-ipad.jpg" aria-label="Enlarge screenshot: Checklists"><img src="../images/checkliste-ipad.jpg" alt="Checklists" width="1600" height="1200" loading="lazy"></a>
+        </article>
+        <article class="bento-tile t-sit">
+          <div class="bento-copy"><h3>Match situations</h3><p>Video review, extra time, 7-metre shoot-out and buzzer, step by step.</p></div>
+          <a class="bento-shot" href="../images/spielsituationen-ipad.jpg" aria-label="Enlarge screenshot: Match situations"><img src="../images/spielsituationen-ipad.jpg" alt="Match situations" width="1600" height="1200" loading="lazy"></a>
+        </article>
+        <article class="bento-tile t-back">
+          <div class="bento-copy"><h3>Back of the sheet</h3><p>Strengths, weaknesses and advice.</p></div>
+          <a class="bento-shot" href="../images/bogen-rueckseite-ipad.jpg" aria-label="Enlarge screenshot: Back of the sheet"><img src="../images/bogen-rueckseite-ipad.jpg" alt="Back of the sheet" width="1600" height="1200" loading="lazy"></a>
+        </article>
+        <article class="bento-tile t-games">
+          <div class="bento-copy"><h3>Status of every coaching</h3><p>Debrief held, entered online, expenses claimed.</p></div>
+          <a class="bento-shot" href="../images/spiele-ipad.jpg" aria-label="Enlarge screenshot: Status of every coaching"><img src="../images/spiele-ipad.jpg" alt="Status of every coaching" width="1600" height="1200" loading="lazy"></a>
+        </article>
+        <article class="bento-tile t-export">
+          <div class="bento-copy"><h3>Export reports</h3><p>Match report, analysis and expenses as PDF, analysis also as Excel.</p></div>
+          <a class="bento-shot" href="../images/export-ipad.jpg" aria-label="Enlarge screenshot: Export reports"><img src="../images/export-ipad.jpg" alt="Export reports" width="1600" height="1200" loading="lazy"></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="videos wrap band" id="videos" aria-labelledby="videos-title">
       <h2 id="videos-title">RefSupport in action</h2>
       <p class="section-lead">Five short videos walk through the app step by step, using real screens and fictional sample data. All videos are silent; on-screen text is in German.</p>
       <div class="video-tabs">
@@ -196,95 +249,18 @@
       </div>
     </section>
 
-    <section class="screenshots" aria-labelledby="screenshots">
-      <h2 id="screenshots">A look inside the app</h2>
-      <p class="section-lead">New in version 1.9.4: the observation sheet in coaching mode.</p>
-      <div class="bento">
-        <article class="bento-tile t-bogen">
-          <div class="bento-copy">
-            <h3>Observation sheet</h3>
-            <p>Score all twelve criteria with a tap, with the total always in view.</p>
-          </div>
-          <a class="bento-shot" href="../images/beobachtungsbogen.jpg" aria-label="Enlarge screenshot: Observation sheet">
-            <img src="../images/beobachtungsbogen.jpg" alt="Observation sheet: criteria list, point selection and total score" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-crit">
-          <div class="bento-copy">
-            <h3>Rate by criteria</h3>
-            <p>Every observation with an assessment and the matching criterion.</p>
-          </div>
-          <a class="bento-shot" href="../images/coaching-notizen.jpg" aria-label="Enlarge screenshot: Rate by criteria">
-            <img src="../images/coaching-notizen.jpg" alt="Detail: rating buttons and criteria" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-back">
-          <div class="bento-copy">
-            <h3>Back of the sheet</h3>
-            <p>Strengths, weaknesses and advice, on rules and on personality.</p>
-          </div>
-          <a class="bento-shot" href="../images/bogen-rueckseite.jpg" aria-label="Enlarge screenshot: Back of the sheet">
-            <img src="../images/bogen-rueckseite.jpg" alt="Detail: text fields on the back of the sheet" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-pen">
-          <div class="bento-copy">
-            <h3>With Apple Pencil</h3>
-            <p>Take notes by hand or with the keyboard.</p>
-          </div>
-          <a class="bento-shot" href="../images/coaching-notizen.jpg" aria-label="Enlarge screenshot: With Apple Pencil">
-            <img src="../images/coaching-notizen.jpg" alt="Detail: observations and pencil tools" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-coach">
-          <div class="bento-copy">
-            <h3>Status of every coaching</h3>
-            <p>Debrief, online entry, expenses: tick them off.</p>
-          </div>
-          <a class="bento-shot" href="../images/coaching-checkliste.jpg" aria-label="Enlarge screenshot: Status of every coaching">
-            <img src="../images/coaching-checkliste.jpg" alt="Detail: coaching checklist in the match overview" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-export">
-          <div class="bento-copy">
-            <h3>Export reports</h3>
-            <p>Match report, analysis and expenses as PDF or Excel.</p>
-          </div>
-          <a class="bento-shot" href="../images/berichte-export.jpg" aria-label="Enlarge screenshot: Export reports">
-            <img src="../images/berichte-export.jpg" alt="Detail: export menu of a match" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-main">
-          <div class="bento-copy">
-            <h3>Delegate mode</h3>
-            <p>Match clock, rosters and event timeline: the whole scorer's table on one screen.</p>
-          </div>
-          <a class="bento-shot" href="../images/delegiertenmodus.jpg" aria-label="Enlarge screenshot: Delegate mode">
-            <img src="../images/delegiertenmodus.jpg" alt="Delegate mode: match clock, rosters and event timeline" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-clock">
-          <div class="bento-copy">
-            <h3>Match clock and score</h3>
-            <p>Goals, suspensions and time-outs go straight into the timeline.</p>
-          </div>
-          <a class="bento-shot" href="../images/delegiertenmodus.jpg" aria-label="Enlarge screenshot: Match clock and score">
-            <img src="../images/delegiertenmodus.jpg" alt="Detail: score and match clock" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-check">
-          <div class="bento-copy">
-            <h3>Delegate checklists</h3>
-            <p>For every phase of match day.</p>
-          </div>
-          <a class="bento-shot" href="../images/checklisten.jpg" aria-label="Enlarge screenshot: Delegate checklists">
-            <img src="../images/checklisten.jpg" alt="Detail: delegate checklists" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-      </div>
+    <section class="wrap notice release-summary" aria-labelledby="latest-version">
+      <h2 id="latest-version">New in version 1.9.4</h2>
+      <p class="meta"><time datetime="2026-11-21">21 November 2026</time> · Build 26 · iOS and macOS</p>
+      <ul>
+        <li>Handball360: import your own appointments directly in the app with logos, referee photos and separate details for timekeeper and scorekeeper.</li>
+        <li>Lineups added directly to the delegate rosters, including on reimport; a notice if a lineup could not be loaded.</li>
+        <li>macOS 14: dialogs and analysis popovers displayed in full again.</li>
+      </ul>
+      <p><a href="changelog.html">All changes</a></p>
     </section>
 
-    <section class="content" aria-labelledby="faq">
+    <section class="content wrap band" aria-labelledby="faq">
       <h2 id="faq">Frequently asked questions</h2>
       <div class="faq">
         <details>
@@ -331,7 +307,19 @@
 
       <h2>Contact</h2>
       <p>If your question is not answered here, email <strong><a href="mailto:info@ref-support.de">info@ref-support.de</a></strong>. Please include the RefSupport version and describe the steps leading to the issue. Do not send passwords or unnecessary personal data.</p>
-      <p class="meta">Last updated: 24 October 2026</p>
+      <p class="meta">Last updated: 20 December 2026</p>
+    </section>
+
+    <section class="closing">
+      <div class="wrap">
+        <img src="../images/app-icon-180.png" alt="" width="84" height="84" loading="lazy">
+        <h2>Ready for the next match?</h2>
+        <p>RefSupport runs on iPad, iPhone and Mac. One subscription covers all your devices with the same Apple Account.</p>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id6801454003">Get it on the App Store</a>
+          <a class="button secondary" href="guide.html">Read the guide</a>
+        </div>
+      </div>
     </section>
   </main>
 

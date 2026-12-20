@@ -3,11 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="RefSupport: aus der Praxis für die Praxis, von der ersten Liga bis zum Breitensport genutzt. Support, Anleitung und häufige Fragen zur App.">
+  <meta name="description" content="RefSupport ist die Handball-App für Schiedsrichtercoaches, Beobachter und technische Delegierte: Szenen live erfassen, im Video auswerten, Beobachtungsbogen ausfüllen und Bericht exportieren. Für iPad, iPhone und Mac.">
   <meta name="color-scheme" content="light dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' https://ref-support.goatcounter.com; style-src 'self'; img-src 'self' data: https://ref-support.goatcounter.com; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
-  <title>Support · RefSupport</title>
-  <link rel="stylesheet" href="styles.css?v=20261215a">
+  <title>RefSupport · App für Schiedsrichter-Coaching und Delegierte im Handball</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="RefSupport · App für Schiedsrichter-Coaching und Delegierte im Handball">
+  <meta property="og:description" content="RefSupport ist die Handball-App für Schiedsrichtercoaches, Beobachter und technische Delegierte: Szenen live erfassen, im Video auswerten, Beobachtungsbogen ausfüllen und Bericht exportieren. Für iPad, iPhone und Mac.">
+  <meta property="og:url" content="https://ref-support.de/">
+  <meta property="og:image" content="https://ref-support.de/images/vorschau.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css?v=20261220a">
   <link rel="icon" type="image/png" href="images/app-icon-64.png">
   <link rel="apple-touch-icon" href="images/app-icon-180.png">
   <link rel="alternate" hreflang="en" href="en/index.html">
@@ -18,12 +24,11 @@
     <div class="header-inner">
       <a class="brand" href="index.html"><img src="images/app-icon-64.png" alt="" width="30" height="30">RefSupport</a>
       <nav class="site-nav" aria-label="Hauptnavigation">
-        <a href="index.html" aria-current="page">Support</a>
+        <a href="#funktionen">Funktionen</a>
+        <a href="#videos">Videos</a>
         <a href="anleitung.html">Anleitung</a>
         <a href="changelog.html">Was ist neu</a>
-        <a href="datenschutz.html">Datenschutz</a>
-        <a href="nutzungsbedingungen.html">Bedingungen</a>
-        <a href="impressum.html">Impressum</a>
+        <a href="#faq">Hilfe</a>
       </nav>
       <nav class="language-nav" aria-label="Sprache">
         <a href="index.html" lang="de" aria-current="page">DE</a>
@@ -32,54 +37,102 @@
     </div>
   </header>
 
-  <main id="inhalt" class="page">
-    <section class="hero hero--device">
-      <div class="hero-text">
-        <p class="eyebrow hero-eyebrow"><img src="images/app-icon-64.png" alt="" width="28" height="28">Aus der Praxis für die Praxis</p>
-        <h1>Unterstützung für deinen Spieltag</h1>
-        <p class="lead">RefSupport unterstützt Schiedsrichtercoaches und technische Delegierte bei Handballspielen: Spiele vorbereiten, Spielzeit und Ereignisse dokumentieren, Beobachtungen und Analysen festhalten sowie Berichte und Abrechnungen exportieren.</p>
-        <p class="hero-claim"><strong>Im Einsatz von der ersten Liga bis zum Breitensport.</strong> Entwickelt aus der Praxis am Spieltag, für die Praxis am Spieltag.</p>
+  <main id="inhalt" class="home">
+    <section class="stage">
+      <div class="wrap stage-text">
+        <p class="stage-eyebrow">Aus der Praxis für die Praxis</p>
+        <h1>Szenen sehen.<br>Besser coachen.</h1>
+        <p class="lead">Die Handball-App für Schiedsrichtercoaches, Beobachter und technische Delegierte. Vom ersten Pfiff bis zum fertigen Bericht, auf iPad, iPhone und Mac.</p>
         <div class="hero-actions">
-          <a class="button" href="anleitung.html">Anleitung für den Einstieg</a>
+          <a class="button" href="https://apps.apple.com/de/app/ref-support/id6801454003">Im App Store laden</a>
           <a class="button secondary" href="#videos">Videos ansehen</a>
-          <a class="button secondary" href="#faq">Häufige Fragen</a>
         </div>
+        <p class="stage-small">14 Tage kostenlos testen, danach Jahresabo. Es gilt die Anzeige im App Store.</p>
       </div>
-      <figure class="hero-device" aria-label="RefSupport auf dem iPad">
-        <div class="ipad">
-          <img src="images/coaching-notizen.jpg" alt="Coaching-Modus auf dem iPad: Spielstand, Spieluhr, Bewertung nach Kriterien und Beobachtungen" width="1049" height="1400" fetchpriority="high">
+      <div class="wrap stage-devices">
+        <div class="device device--ipad"><img src="images/videoanalyse-ipad.jpg" alt="Videoanalyse auf dem iPad: Spielfeld, Szenenliste und Bewertung" width="1600" height="1200" fetchpriority="high"></div>
+        <div class="device device--iphone"><img src="images/iphone-szene.jpg" alt="Szene auf dem iPhone erfassen: Spieluhr, Bewertung und Kriterien" width="720" height="1564"></div>
+      </div>
+    </section>
+
+    <section class="wrap band" aria-labelledby="who">
+      <p class="claim">Im Einsatz von der ersten Liga bis zum Breitensport.</p>
+      <h2 id="who">Für wen ist RefSupport?</h2>
+      <div class="roles">
+        <article><h3>Schiedsrichtercoaches</h3><p>Szenen mit Bewertung und Kriterium festhalten und das Gespräch mit passenden Videostellen führen.</p></article>
+        <article><h3>Beobachter</h3><p>Punkte und Mängel vergeben, Texte erfassen und den Beobachterbericht als Excel-Datei weitergeben.</p></article>
+        <article><h3>Technische Delegierte</h3><p>Spieluhr, Kader, Strafen, Team-Time-outs und Checklisten am Kampfgericht im Blick behalten.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap band" aria-labelledby="funktionen">
+      <h2 id="funktionen">Vom Spielfeldrand bis zum Bericht</h2>
+      <p class="section-lead">Drei Schritte, ein Ablauf. Was du am Spieltag notierst, ist danach schon an der richtigen Stelle.</p>
+      <article class="feature">
+        <div class="feature-text">
+          <p class="step">1. Live erfassen</p>
+          <h3>Szenen festhalten, während das Spiel läuft</h3>
+          <p>Bewertung, Kriterium und Kommentar mit wenigen Tipps. Die Spielzeit ist immer dabei.</p>
+          <ul class="checks"><li>Kriterien A1 bis B4 direkt zum Antippen</li><li>Getippt oder handschriftlich mit dem Apple Pencil</li><li>Wichtige Szenen mit Stern markieren</li></ul>
         </div>
-        <figcaption>Coaching-Modus am Spieltag</figcaption>
-      </figure>
-    </section>
-
-    <section class="notice release-summary" aria-labelledby="latest-version">
-      <h2 id="latest-version">Neu in Version 1.9.4</h2>
-      <p class="meta"><time datetime="2026-11-21">21. November 2026</time> · Build 26 · iOS und macOS</p>
-      <ul>
-        <li>Handball360: Eigene Ansetzungen direkt in der App mit Logos, Schiedsrichterfotos und getrennten Angaben für Zeitnehmer und Sekretär importieren.</li>
-        <li>Aufstellungen direkt im Delegierten-Kader, auch beim erneuten Import; Hinweis bei nicht geladener Aufstellung.</li>
-        <li>macOS 14: Dialoge und Analyse-Popover wieder vollständig sichtbar.</li>
-      </ul>
-      <p><a href="changelog.html">Alle Änderungen</a></p>
-    </section>
-
-    <section class="cards" aria-label="Funktionsübersicht">
-      <article class="card">
-        <h2>Vorbereiten</h2>
-        <p>Spiele aus Ligen und Pokalen bundesweit über handball.net sowie aus HVNB und seinen Regionen über nuLiga und eigene Ansetzungen aus Handball360 importieren, Mannschaften und Kader erfassen und eigene Dokumente offline bereithalten.</p>
+        <div class="visual"><div class="device device--ipad"><img src="images/live-coaching.jpg" alt="Coaching-Modus auf dem iPad mit Spielstand, Spieluhr und Kriterien" width="1600" height="1200" loading="lazy"></div></div>
       </article>
-      <article class="card">
-        <h2>Begleiten</h2>
-        <p>Spieluhr, Tore, Strafen, Team-Time-outs, Checklisten, Textnotizen und handschriftliche Beobachtungen an einem Ort führen.</p>
+      <article class="feature">
+        <div class="feature-text">
+          <p class="step">2. Im Video auswerten</p>
+          <h3>Szene antippen, Video springt hin</h3>
+          <p>Verbinde deine Notizen mit dem Sportlounge-Video oder einer eigenen Videodatei und gehe die Szenen der Reihe nach durch.</p>
+          <ul class="checks"><li>Szenen nach Bewertung und Kategorie filtern</li><li>Am Mac: Video in eigenem Fenster, etwa auf dem zweiten Bildschirm</li><li>Szenen als Clips in die Sportlounge hochladen</li></ul>
+        </div>
+        <div class="visual"><div class="device device--mac"><img src="images/videoanalyse-mac.jpg" alt="Videoanalyse am Mac mit Szenenliste und Szenendetails" width="1800" height="1125" loading="lazy"></div></div>
       </article>
-      <article class="card">
-        <h2>Auswerten</h2>
-        <p>Spielprotokolle und Reisekostenabrechnungen als PDF, Analysen mit Spieldaten als PDF oder Excel exportieren. Szenen als Clips in die Sportlounge hochladen oder ein Spiel als RefSupport-Datei teilen.</p>
+      <article class="feature">
+        <div class="feature-text">
+          <p class="step">3. Bogen und Bericht</p>
+          <h3>Der Beobachterbericht ist sofort fertig</h3>
+          <p>Zu jedem Kriterium siehst du deine Szenen, vergibst Punkte per Tipp und hast die Gesamtpunktzahl im Blick.</p>
+          <ul class="checks"><li>Mängel und ursächliche Fehler zum Antippen</li><li>Texte einzeln für das Online-Formular kopieren</li><li>Bericht als Excel-Datei sichern und weitergeben</li></ul>
+        </div>
+        <div class="visual visual--report"><div class="device device--ipad"><img src="images/beobachtungsbogen-ipad.jpg" alt="Beobachtungsbogen auf dem iPad mit Punkten und Gesamtpunktzahl" width="1600" height="1200" loading="lazy"></div><div class="paper"><img src="images/beobachterbericht.jpg" alt="Fertiger Beobachterbericht als Excel-Datei" width="1000" height="1416" loading="lazy"></div></div>
       </article>
     </section>
 
-    <section class="videos" id="videos" aria-labelledby="videos-title">
+    <section class="wrap band" aria-labelledby="screenshots">
+      <h2 id="screenshots">Und alles andere rund ums Spiel</h2>
+      <p class="section-lead">Vorbereiten, dokumentieren, abrechnen: an einem Ort.</p>
+      <div class="bento">
+        <article class="bento-tile t-main">
+          <div class="bento-copy"><h3>Delegiertenmodus</h3><p>Spieluhr, Kader und Ereignis-Timeline: alles vom Kampfgericht auf einem Bildschirm.</p></div>
+          <a class="bento-shot" href="images/delegierte-ipad.jpg" aria-label="Screenshot vergrößern: Delegiertenmodus"><img src="images/delegierte-ipad.jpg" alt="Delegiertenmodus" width="1600" height="1200" loading="lazy"></a>
+        </article>
+        <article class="bento-tile t-imp">
+          <div class="bento-copy"><h3>Importieren statt abtippen</h3><p>Aus der Liga, aus Handball360 oder aus einer Datei.</p></div>
+          <a class="bento-shot" href="images/iphone-import.jpg" aria-label="Screenshot vergrößern: Importieren statt abtippen"><img src="images/iphone-import.jpg" alt="Importieren statt abtippen" width="720" height="1564" loading="lazy"></a>
+        </article>
+        <article class="bento-tile t-check">
+          <div class="bento-copy"><h3>Checklisten</h3><p>Für jede Phase des Spieltags.</p></div>
+          <a class="bento-shot" href="images/checkliste-ipad.jpg" aria-label="Screenshot vergrößern: Checklisten"><img src="images/checkliste-ipad.jpg" alt="Checklisten" width="1600" height="1200" loading="lazy"></a>
+        </article>
+        <article class="bento-tile t-sit">
+          <div class="bento-copy"><h3>Spielsituationen</h3><p>Videobeweis, Verlängerung, 7-m-Werfen und Buzzer Schritt für Schritt.</p></div>
+          <a class="bento-shot" href="images/spielsituationen-ipad.jpg" aria-label="Screenshot vergrößern: Spielsituationen"><img src="images/spielsituationen-ipad.jpg" alt="Spielsituationen" width="1600" height="1200" loading="lazy"></a>
+        </article>
+        <article class="bento-tile t-back">
+          <div class="bento-copy"><h3>Rückseite des Bogens</h3><p>Stärken, Schwächen und Hinweise.</p></div>
+          <a class="bento-shot" href="images/bogen-rueckseite-ipad.jpg" aria-label="Screenshot vergrößern: Rückseite des Bogens"><img src="images/bogen-rueckseite-ipad.jpg" alt="Rückseite des Bogens" width="1600" height="1200" loading="lazy"></a>
+        </article>
+        <article class="bento-tile t-games">
+          <div class="bento-copy"><h3>Stand jedes Coachings</h3><p>Gespräch geführt, online eingetragen, abgerechnet.</p></div>
+          <a class="bento-shot" href="images/spiele-ipad.jpg" aria-label="Screenshot vergrößern: Stand jedes Coachings"><img src="images/spiele-ipad.jpg" alt="Stand jedes Coachings" width="1600" height="1200" loading="lazy"></a>
+        </article>
+        <article class="bento-tile t-export">
+          <div class="bento-copy"><h3>Berichte exportieren</h3><p>Protokoll, Analyse und Reisekosten als PDF, Analyse auch als Excel.</p></div>
+          <a class="bento-shot" href="images/export-ipad.jpg" aria-label="Screenshot vergrößern: Berichte exportieren"><img src="images/export-ipad.jpg" alt="Berichte exportieren" width="1600" height="1200" loading="lazy"></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="videos wrap band" id="videos" aria-labelledby="videos-title">
       <h2 id="videos-title">RefSupport in Aktion</h2>
       <p class="section-lead">Fünf kurze Videos zeigen die App Schritt für Schritt – mit echten Bildschirmen und erfundenen Beispieldaten. Alle Videos sind ohne Ton.</p>
       <div class="video-tabs">
@@ -196,95 +249,18 @@
       </div>
     </section>
 
-    <section class="screenshots" aria-labelledby="screenshots">
-      <h2 id="screenshots">Einblicke in die App</h2>
-      <p class="section-lead">Neu in Version 1.9.4: der Beobachtungsbogen im Coaching-Modus.</p>
-      <div class="bento">
-        <article class="bento-tile t-bogen">
-          <div class="bento-copy">
-            <h3>Beobachtungsbogen</h3>
-            <p>Punkte per Tipp zu allen zwölf Kriterien, die Gesamtpunktzahl immer im Blick.</p>
-          </div>
-          <a class="bento-shot" href="images/beobachtungsbogen.jpg" aria-label="Screenshot vergrößern: Beobachtungsbogen">
-            <img src="images/beobachtungsbogen.jpg" alt="Beobachtungsbogen: Kriterienliste, Punktauswahl und Gesamtpunktzahl" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-crit">
-          <div class="bento-copy">
-            <h3>Bewerten nach Kriterien</h3>
-            <p>Jede Beobachtung mit Einschätzung und passendem Kriterium.</p>
-          </div>
-          <a class="bento-shot" href="images/coaching-notizen.jpg" aria-label="Screenshot vergrößern: Bewerten nach Kriterien">
-            <img src="images/coaching-notizen.jpg" alt="Ausschnitt: Bewertungsknöpfe und Kriterien" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-back">
-          <div class="bento-copy">
-            <h3>Rückseite des Bogens</h3>
-            <p>Stärken, Schwächen und Hinweise, regeltechnisch und persönlich.</p>
-          </div>
-          <a class="bento-shot" href="images/bogen-rueckseite.jpg" aria-label="Screenshot vergrößern: Rückseite des Bogens">
-            <img src="images/bogen-rueckseite.jpg" alt="Ausschnitt: Textfelder der Bogen-Rückseite" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-pen">
-          <div class="bento-copy">
-            <h3>Mit dem Apple Pencil</h3>
-            <p>Handschriftlich oder per Tastatur notieren.</p>
-          </div>
-          <a class="bento-shot" href="images/coaching-notizen.jpg" aria-label="Screenshot vergrößern: Mit dem Apple Pencil">
-            <img src="images/coaching-notizen.jpg" alt="Ausschnitt: Beobachtungen und Stiftwerkzeuge" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-coach">
-          <div class="bento-copy">
-            <h3>Stand jedes Coachings</h3>
-            <p>Gespräch, Eintrag, Abrechnung: alles abhaken.</p>
-          </div>
-          <a class="bento-shot" href="images/coaching-checkliste.jpg" aria-label="Screenshot vergrößern: Stand jedes Coachings">
-            <img src="images/coaching-checkliste.jpg" alt="Ausschnitt: Coaching-Checkliste in der Spielübersicht" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-export">
-          <div class="bento-copy">
-            <h3>Berichte exportieren</h3>
-            <p>Protokoll, Analyse und Reisekosten als PDF oder Excel.</p>
-          </div>
-          <a class="bento-shot" href="images/berichte-export.jpg" aria-label="Screenshot vergrößern: Berichte exportieren">
-            <img src="images/berichte-export.jpg" alt="Ausschnitt: Exportmenü eines Spiels" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-main">
-          <div class="bento-copy">
-            <h3>Delegiertenmodus</h3>
-            <p>Spieluhr, Kader und Ereignis-Timeline: alles vom Kampfgericht auf einem Bildschirm.</p>
-          </div>
-          <a class="bento-shot" href="images/delegiertenmodus.jpg" aria-label="Screenshot vergrößern: Delegiertenmodus">
-            <img src="images/delegiertenmodus.jpg" alt="Delegiertenmodus: Spieluhr, Kader und Ereignis-Timeline" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-clock">
-          <div class="bento-copy">
-            <h3>Spieluhr und Spielstand</h3>
-            <p>Tore, Strafen und Time-outs laufen direkt in die Timeline.</p>
-          </div>
-          <a class="bento-shot" href="images/delegiertenmodus.jpg" aria-label="Screenshot vergrößern: Spieluhr und Spielstand">
-            <img src="images/delegiertenmodus.jpg" alt="Ausschnitt: Spielstand und Spieluhr" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-        <article class="bento-tile t-check">
-          <div class="bento-copy">
-            <h3>Delegierten-Checklisten</h3>
-            <p>Für jede Phase des Spieltags.</p>
-          </div>
-          <a class="bento-shot" href="images/checklisten.jpg" aria-label="Screenshot vergrößern: Delegierten-Checklisten">
-            <img src="images/checklisten.jpg" alt="Ausschnitt: Delegierten-Checklisten" width="1049" height="1400" loading="lazy">
-          </a>
-        </article>
-      </div>
+    <section class="wrap notice release-summary" aria-labelledby="latest-version">
+      <h2 id="latest-version">Neu in Version 1.9.4</h2>
+      <p class="meta"><time datetime="2026-11-21">21. November 2026</time> · Build 26 · iOS und macOS</p>
+      <ul>
+        <li>Handball360: Eigene Ansetzungen direkt in der App mit Logos, Schiedsrichterfotos und getrennten Angaben für Zeitnehmer und Sekretär importieren.</li>
+        <li>Aufstellungen direkt im Delegierten-Kader, auch beim erneuten Import; Hinweis bei nicht geladener Aufstellung.</li>
+        <li>macOS 14: Dialoge und Analyse-Popover wieder vollständig sichtbar.</li>
+      </ul>
+      <p><a href="changelog.html">Alle Änderungen</a></p>
     </section>
 
-    <section class="content" aria-labelledby="faq">
+    <section class="content wrap band" aria-labelledby="faq">
       <h2 id="faq">Häufige Fragen</h2>
       <div class="faq">
         <details>
@@ -331,7 +307,19 @@
 
       <h2>Kontakt</h2>
       <p>Wenn deine Frage nicht beantwortet wurde, schreibe an <strong><a href="mailto:info@ref-support.de">info@ref-support.de</a></strong>. Bitte nenne die verwendete RefSupport-Version und beschreibe die Schritte bis zum Problem. Sende keine Passwörter oder unnötigen personenbezogenen Daten.</p>
-      <p class="meta">Stand: 24. Oktober 2026</p>
+      <p class="meta">Stand: 20. Dezember 2026</p>
+    </section>
+
+    <section class="closing">
+      <div class="wrap">
+        <img src="images/app-icon-180.png" alt="" width="84" height="84" loading="lazy">
+        <h2>Bereit für das nächste Spiel?</h2>
+        <p>RefSupport läuft auf iPad, iPhone und Mac. Ein Abo gilt auf allen deinen Geräten mit demselben Apple Account.</p>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/de/app/ref-support/id6801454003">Im App Store laden</a>
+          <a class="button secondary" href="anleitung.html">Anleitung lesen</a>
+        </div>
+      </div>
     </section>
   </main>
 
