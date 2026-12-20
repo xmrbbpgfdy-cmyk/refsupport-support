@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="light dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' https://ref-support.goatcounter.com; style-src 'self'; img-src 'self' data: https://ref-support.goatcounter.com; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
   <title>Datenschutz · RefSupport</title>
-  <link rel="stylesheet" href="styles.css?v=20261220a">
+  <link rel="stylesheet" href="styles.css?v=20261220b">
   <link rel="icon" type="image/png" href="images/app-icon-64.png">
   <link rel="apple-touch-icon" href="images/app-icon-180.png">
   <link rel="alternate" hreflang="en" href="en/privacy.html">
@@ -35,7 +35,7 @@
     <p class="eyebrow">Rechtliches</p>
     <h1>Datenschutzerklärung</h1>
     <p class="lead">Diese Erklärung beschreibt die Verarbeitung personenbezogener Daten in der App RefSupport und auf dieser Support-Website. Die RefSupport-App betreibt keinen eigenen Backend-Server und enthält keine Werbung, kein Nutzertracking und keine Analytics- oder Crash-Reporting-Dienste.</p>
-    <p class="meta">Stand: 11. Dezember 2026</p>
+    <p class="meta">Stand: 20. Dezember 2026</p>
 
     <h2>1. Verantwortlicher</h2>
     <p>Oliver Frankholz<br>Fedelhören 38<br>28203 Bremen<br>Deutschland</p>
@@ -64,6 +64,19 @@
     <p>Spiele liegen als JSON-Dateien im Dokumentbereich der App; eigene Dokumente liegen im Application-Support-Bereich. Profildaten und einzelne Einstellungen liegen in <code>UserDefaults</code>, Sportlounge-Zugangsdaten im Schlüsselbund und abgerufene Spielplandaten im Cache.</p>
     <p>Spiele und eigene Dokumente werden bei verfügbarem iCloud-Konto automatisch über Apples CloudKit in der privaten Datenbank des Nutzers im Container <code>iCloud.com.oliverfrankholz.HandballTimer</code> synchronisiert. Das umfasst auch personenbezogene Inhalte, die in Spielen oder eigenen Dokumenten enthalten sind. Ebenfalls synchronisiert werden das Profil aus „Meine Daten“, die als „Meine Ligen“ markierten Ligen und die Auswahl der nuLiga-Quellen. Der Sportlounge-Schlüsselbund wird durch diese eigene CloudKit-Funktion nicht synchronisiert.</p>
     <p>Vor einer Verringerung des lokalen Spielbestands legt RefSupport eine lokale Sicherung an und behält höchstens fünf solcher Spielstand-Sicherungen. Deshalb kann ein gelöschtes Spiel vorübergehend noch in diesen rotierenden lokalen Sicherungen enthalten sein. In CloudKit bleiben für gelöschte Spiele und Dokumente technische Löschinformationen bestehen, damit andere Geräte gelöschte Inhalte nicht erneut hochladen. Spiele, die älter als 90 Tage sind, werden lediglich archiviert und nicht automatisch gelöscht. Kann RefSupport ein gespeichertes Spiel nicht lesen oder stammt es aus einer neueren App-Version, bleibt es unverändert erhalten und wird zusätzlich in einer lokalen Sicherungsdatei abgelegt.</p>
+
+    <h3 id="windows">RefSupport für Windows</h3>
+    <p>Die Windows-App ist noch nicht erhältlich. Sobald sie erscheint, gilt diese Erklärung auch für sie, mit folgenden Abweichungen:</p>
+    <ul>
+      <li><strong>Anmeldung:</strong> Du meldest dich in einem eigenen Fenster auf den Seiten von Apple an. RefSupport erhält weder dein Passwort noch den Bestätigungscode. Apple übergibt der App ein zeitlich begrenztes Sitzungstoken für deinen privaten RefSupport-Bereich in iCloud. Es wird mit der Windows-Verschlüsselung deines Benutzerkontos gespeichert und beim Abmelden gelöscht.</li>
+      <li><strong>Abgleich:</strong> Spiele, eigene Dokumente, das Profil, „Meine Ligen“ und Einstellungen werden verschlüsselt direkt zwischen deinem PC und Apples CloudKit-Schnittstelle übertragen (<code>api.apple-cloudkit.com</code> und die von Apple gelieferten iCloud-Adressen). Einen eigenen Server von RefSupport gibt es auch hier nicht.</li>
+      <li><strong>Abo-Nachweis:</strong> Damit dein Abo unter Windows gilt, legt die App auf iPad, iPhone oder Mac den von Apple signierten Kaufnachweis in deiner privaten iCloud-Datenbank ab. Er enthält unter anderem Produkt, Transaktionsnummern sowie Kauf- und Ablaufdatum, aber keine Zahlungsmittel. Die Windows-App prüft ihn auf deinem PC.</li>
+      <li><strong>Handschrift:</strong> Für Spiele mit handschriftlichen Notizen speichert die App zusätzlich eine unter Windows lesbare Kopie der Zeichnungen in deiner privaten iCloud-Datenbank. Sie wird nach dem Löschen des Spiels beim Abgleich entfernt.</li>
+      <li><strong>Sportlounge und Handball360:</strong> Was in den Abschnitten oben zum Apple-Schlüsselbund steht, gilt unter Windows für verschlüsselte Dateien in deinem Benutzerprofil. Eigene Videodateien bleiben auf dem PC und werden nicht abgeglichen.</li>
+      <li><strong>Speicherort:</strong> Spiele, Profil, Dokumente und Sicherungskopien liegen im Windows-Benutzerprofil und werden von RefSupport nicht zusätzlich verschlüsselt. Nutze deshalb ein eigenes, geschütztes Windows-Konto.</li>
+      <li><strong>Download:</strong> GitHub stellt die Installationsdatei bereit und verarbeitet dabei Verbindungsdaten wie deine IP-Adresse, siehe Abschnitt 10.</li>
+    </ul>
+    <p>Die Windows-App baut auf Open-Source-Komponenten wie Electron auf. Auch sie enthält keine Werbung, kein Tracking und keine Analysedienste.</p>
 
     <h2>4. Netzwerkverbindungen und Empfänger</h2>
     <p>Bei jeder Internetverbindung fallen beim jeweiligen Dienst technisch notwendige Daten wie IP-Adresse, Zeitpunkt, angefragte Adresse und Geräte-/HTTP-Metadaten an. RefSupport stellt nur für die nachfolgend beschriebenen Funktionen Verbindungen her:</p>
@@ -94,7 +107,7 @@
     <p>Auf deine Aktion erstellt RefSupport temporäre PDF-Dateien für Spielprotokolle, Analysen und Abrechnungen, Textzusammenfassungen oder <code>.refsupportgame</code>-Dateien. Diese können personenbezogene Inhalte aus dem Spiel oder Profil enthalten. Die Weitergabe erfolgt erst über das System-Teilen-Menü an den von dir ausgewählten Dienst oder Empfänger. Temporäre Dateien unterliegen anschließend der Speicherverwaltung des Betriebssystems; beim Empfänger gelten dessen Datenschutzbestimmungen.</p>
 
     <h2>7. Drittanbieter-SDKs, Tracking und automatisierte Entscheidungen</h2>
-    <p>In der App sind keine Drittanbieter-SDKs eingebunden. Es gibt kein Werbetracking, keine Analytics, kein eigenes Crash-Reporting und keine automatisierte Entscheidungsfindung oder Profilbildung.</p>
+    <p>In der App für iPad, iPhone und Mac sind keine Drittanbieter-SDKs eingebunden. Es gibt kein Werbetracking, keine Analytics, kein eigenes Crash-Reporting und keine automatisierte Entscheidungsfindung oder Profilbildung.</p>
 
     <h2>8. Rechtsgrundlagen</h2>
     <ul>
@@ -139,6 +152,7 @@
     <div class="footer-inner">
       <p>© Oliver Frankholz</p>
       <nav class="footer-links" aria-label="Weitere Informationen">
+        <a href="windows.html">RefSupport für Windows</a>
         <a href="changelog.html">Was ist neu</a>
         <a href="datenschutz.html" aria-current="page">Datenschutz</a>
         <a href="nutzungsbedingungen.html">Nutzungsbedingungen</a>
