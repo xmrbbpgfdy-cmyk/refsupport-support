@@ -711,12 +711,19 @@ details,
   color: var(--text);
   text-align: center;
   background:
-    url("images/spielfeld.svg") 50% 100% / max(100%, 70rem) auto no-repeat,
+    url("images/spielfeld-links.svg") 0 50% / auto 92% no-repeat,
+    url("images/spielfeld-rechts.svg") 100% 50% / auto 92% no-repeat,
     linear-gradient(160deg, #0d1826, #12294a 55%, #14497a);
 }
 
+/* Handballfeld maßstäblich: Tor, 6-m-, 9-m-, 7-m- und 4-m-Linie */
 .stage {
+  --court: clamp(17rem, (50vw - 30rem) * 1.4, 26rem);
   padding-top: clamp(3rem, 8vw, 6rem);
+  background:
+    url("images/spielfeld-links.svg") 0 calc(100% - 2rem) / var(--court) auto no-repeat,
+    url("images/spielfeld-rechts.svg") 100% calc(100% - 2rem) / var(--court) auto no-repeat,
+    linear-gradient(160deg, #0d1826, #12294a 55%, #14497a);
 }
 
 .stage-eyebrow {
@@ -1095,6 +1102,28 @@ details,
 
   .feature:nth-of-type(even) .feature-text {
     order: 0;
+  }
+}
+
+@media (width < 78rem) {
+  .closing {
+    background: linear-gradient(160deg, #0d1826, #12294a 55%, #14497a);
+  }
+}
+
+@media (width < 78rem) {
+  .stage {
+    background:
+      url("images/spielfeld-unten.svg") 50% 100% / min(100%, 44rem) auto no-repeat,
+      linear-gradient(160deg, #0d1826, #12294a 55%, #14497a);
+  }
+
+  .stage-devices {
+    padding-bottom: 7.5rem;
+  }
+
+  .stage-devices .device--iphone {
+    bottom: 4.5rem;
   }
 }
 
