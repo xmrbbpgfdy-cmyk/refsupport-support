@@ -656,6 +656,7 @@ details,
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
+  margin-left: 0.6rem;
   padding: 0.25rem 0.65rem;
   color: var(--text);
   background: color-mix(in srgb, var(--text) 12%, transparent);
