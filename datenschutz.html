@@ -35,7 +35,7 @@
     <p class="eyebrow">Rechtliches</p>
     <h1>Datenschutzerklärung</h1>
     <p class="lead">Diese Erklärung beschreibt die Verarbeitung personenbezogener Daten in der App RefSupport und auf dieser Support-Website. Die RefSupport-App betreibt keinen eigenen Backend-Server und enthält keine Werbung, kein Nutzertracking und keine Analytics- oder Crash-Reporting-Dienste.</p>
-    <p class="meta">Stand: 20. Dezember 2026</p>
+    <p class="meta">Stand: 23. Dezember 2026</p>
 
     <h2>1. Verantwortlicher</h2>
     <p>Oliver Frankholz<br>Fedelhören 38<br>28203 Bremen<br>Deutschland</p>
@@ -66,12 +66,13 @@
     <p>Vor einer Verringerung des lokalen Spielbestands legt RefSupport eine lokale Sicherung an und behält höchstens fünf solcher Spielstand-Sicherungen. Deshalb kann ein gelöschtes Spiel vorübergehend noch in diesen rotierenden lokalen Sicherungen enthalten sein. In CloudKit bleiben für gelöschte Spiele und Dokumente technische Löschinformationen bestehen, damit andere Geräte gelöschte Inhalte nicht erneut hochladen. Spiele, die älter als 90 Tage sind, werden lediglich archiviert und nicht automatisch gelöscht. Kann RefSupport ein gespeichertes Spiel nicht lesen oder stammt es aus einer neueren App-Version, bleibt es unverändert erhalten und wird zusätzlich in einer lokalen Sicherungsdatei abgelegt.</p>
 
     <h3 id="windows">RefSupport für Windows</h3>
-    <p>Die Windows-App ist noch nicht erhältlich. Sobald sie erscheint, gilt diese Erklärung auch für sie, mit folgenden Abweichungen:</p>
+    <p>Diese Erklärung gilt auch für die jetzt verfügbare Windows-Beta.</p>
+    <p>Ab Version 1.9.6 speichert RefSupport auf iPad, iPhone und Mac beim Abgleich deinen Abo-Nachweis und eine Kopie deiner handschriftlichen Notizen in deiner privaten iCloud-Datenbank. Das gilt auch, wenn du die Windows-App nicht nutzt.</p>
     <ul>
       <li><strong>Anmeldung:</strong> Du meldest dich in einem eigenen Fenster auf den Seiten von Apple an. RefSupport erhält weder dein Passwort noch den Bestätigungscode. Apple übergibt der App ein zeitlich begrenztes Sitzungstoken für deinen privaten RefSupport-Bereich in iCloud. Es wird mit der Windows-Verschlüsselung deines Benutzerkontos gespeichert und beim Abmelden gelöscht.</li>
       <li><strong>Abgleich:</strong> Spiele, eigene Dokumente, das Profil, „Meine Ligen“ und Einstellungen werden verschlüsselt direkt zwischen deinem PC und Apples CloudKit-Schnittstelle übertragen (<code>api.apple-cloudkit.com</code> und die von Apple gelieferten iCloud-Adressen). Einen eigenen Server von RefSupport gibt es auch hier nicht.</li>
-      <li><strong>Abo-Nachweis:</strong> Damit dein Abo unter Windows gilt, legt die App auf iPad, iPhone oder Mac den von Apple signierten Kaufnachweis in deiner privaten iCloud-Datenbank ab. Er enthält unter anderem Produkt, Transaktionsnummern sowie Kauf- und Ablaufdatum, aber keine Zahlungsmittel. Die Windows-App prüft ihn auf deinem PC.</li>
-      <li><strong>Handschrift:</strong> Für Spiele mit handschriftlichen Notizen speichert die App zusätzlich eine unter Windows lesbare Kopie der Zeichnungen in deiner privaten iCloud-Datenbank. Sie wird nach dem Löschen des Spiels beim Abgleich entfernt.</li>
+      <li><strong>Abo-Nachweis:</strong> Der von Apple signierte Kaufnachweis enthält unter anderem Produkt, Transaktionsnummern sowie Kauf- und Ablaufdatum, aber keine Zahlungsmittel. Die Windows-App prüft ihn auf deinem PC.</li>
+      <li><strong>Handschrift:</strong> Die Kopie deiner Zeichnungen liegt in einem unter Windows lesbaren Vektorformat vor. Sie wird nach dem Löschen des Spiels beim Abgleich entfernt.</li>
       <li><strong>Sportlounge und Handball360:</strong> Was in den Abschnitten oben zum Apple-Schlüsselbund steht, gilt unter Windows für verschlüsselte Dateien in deinem Benutzerprofil. Eigene Videodateien bleiben auf dem PC und werden nicht abgeglichen.</li>
       <li><strong>Speicherort:</strong> Spiele, Profil, Dokumente und Sicherungskopien liegen im Windows-Benutzerprofil und werden von RefSupport nicht zusätzlich verschlüsselt. Nutze deshalb ein eigenes, geschütztes Windows-Konto.</li>
       <li><strong>Download:</strong> GitHub stellt die Installationsdatei bereit und verarbeitet dabei Verbindungsdaten wie deine IP-Adresse, siehe Abschnitt 10.</li>
@@ -81,7 +82,7 @@
     <h2>4. Netzwerkverbindungen und Empfänger</h2>
     <p>Bei jeder Internetverbindung fallen beim jeweiligen Dienst technisch notwendige Daten wie IP-Adresse, Zeitpunkt, angefragte Adresse und Geräte-/HTTP-Metadaten an. RefSupport stellt nur für die nachfolgend beschriebenen Funktionen Verbindungen her:</p>
     <ul>
-      <li><strong>Apple iCloud/CloudKit:</strong> Synchronisation von Spielen, eigenen Dokumenten, dem Profil aus „Meine Daten“, „Meine Ligen“ und der Auswahl der nuLiga-Quellen in der privaten iCloud-Datenbank.</li>
+      <li><strong>Apple iCloud/CloudKit:</strong> Synchronisation von Spielen, eigenen Dokumenten, dem Profil aus „Meine Daten“, „Meine Ligen“ und der Auswahl der nuLiga-Quellen in der privaten iCloud-Datenbank. Ab Version 1.9.6 kommen der Abo-Nachweis und eine Kopie der handschriftlichen Notizen hinzu.</li>
       <li><strong>Apple App Store/StoreKit:</strong> Laden der Aboprodukte, Kauf, Prüfung des Abostatus und Wiederherstellung von Käufen. RefSupport erhält Produkt-ID, verifizierten Berechtigungsstatus und gegebenenfalls Ablauf-, Widerrufs- und Upgrade-Informationen, aber keine Kreditkarten- oder vollständigen Zahlungsdaten.</li>
       <li><strong>Apple Karten- und Routendienst:</strong> Geocodierung der eingegebenen Start- und Hallenadresse und Berechnung der Fahrstrecke. Der aktuelle Gerätestandort wird nicht abgefragt.</li>
       <li><strong><code>www.handball.net</code>:</strong> Abruf von Wettbewerben, Spielplänen, Mannschaften, Spielorten, Offiziellen und den in den Antworten angegebenen Logo-/Foto-Dateien.</li>

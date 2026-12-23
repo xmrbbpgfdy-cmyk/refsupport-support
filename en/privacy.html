@@ -35,7 +35,7 @@
     <p class="eyebrow">Legal</p>
     <h1>Privacy Policy</h1>
     <p class="lead">This policy describes how personal data is processed in the RefSupport app and on this support website. The RefSupport app does not operate its own backend server and contains no advertising, no user tracking, and no analytics or crash-reporting services.</p>
-    <p class="meta">Last updated: 20 December 2026. This English version is a convenience translation; the <a href="../datenschutz.html">German version</a> prevails.</p>
+    <p class="meta">Last updated: 23 December 2026. This English version is a convenience translation; the <a href="../datenschutz.html">German version</a> prevails.</p>
 
     <h2>1. Controller</h2>
     <p>Oliver Frankholz<br>Fedelhören 38<br>28203 Bremen<br>Germany</p>
@@ -66,12 +66,13 @@
     <p>Before the local set of matches is reduced, RefSupport creates a local backup and keeps at most five such backups. A deleted match may therefore temporarily remain in these rotating local backups. In CloudKit, technical deletion markers remain for deleted matches and documents so that other devices do not upload deleted content again. Matches older than 90 days are merely archived and are not deleted automatically. If RefSupport cannot read a saved match or the match comes from a newer app version, it is kept unchanged and additionally stored in a local backup file.</p>
 
     <h3 id="windows">RefSupport for Windows</h3>
-    <p>The Windows app is not available yet. Once it is released, this policy also applies to it, with the following differences:</p>
+    <p>This policy also applies to the Windows app, now available in beta.</p>
+    <p>From version 1.9.6 onwards, RefSupport on iPad, iPhone and Mac saves proof of your subscription and a copy of your handwritten notes in your private iCloud database when you sync. This happens even if you do not use the Windows app.</p>
     <ul>
       <li><strong>Sign-in:</strong> You sign in on Apple’s pages in a separate window. RefSupport receives neither your password nor the verification code. Apple gives the app a time-limited session token for your private RefSupport area in iCloud. It is stored using the Windows encryption of your user account and deleted when you sign out.</li>
       <li><strong>Sync:</strong> Matches, your documents, your profile, “My Leagues” and settings are transferred in encrypted form directly between your PC and Apple’s CloudKit interface (<code>api.apple-cloudkit.com</code> and the iCloud addresses supplied by Apple). RefSupport does not operate a server of its own here either.</li>
-      <li><strong>Proof of subscription:</strong> So that your subscription applies on Windows, the app on iPad, iPhone or Mac stores the purchase record signed by Apple in your private iCloud database. It contains, among other things, the product, transaction numbers, and purchase and expiry dates, but no payment method. The Windows app checks it on your PC.</li>
-      <li><strong>Handwriting:</strong> For matches with handwritten notes, the app also stores a copy of the drawings that Windows can read in your private iCloud database. It is removed during sync after the match is deleted.</li>
+      <li><strong>Proof of subscription:</strong> The purchase record signed by Apple contains, among other things, the product, transaction numbers, and purchase and expiry dates, but no payment method. The Windows app checks it on your PC.</li>
+      <li><strong>Handwriting:</strong> The copy of your drawings uses a vector format that Windows can read. It is removed during sync after the match is deleted.</li>
       <li><strong>Sportlounge and Handball360:</strong> What the sections above say about the Apple Keychain applies on Windows to encrypted files in your user profile. Your own video files stay on the PC and are not synced.</li>
       <li><strong>Storage location:</strong> Matches, profile, documents and backups are stored in your Windows user profile and are not additionally encrypted by RefSupport. Use your own, protected Windows account.</li>
       <li><strong>Download:</strong> GitHub provides the installer and processes connection data such as your IP address in the process, see section 10.</li>
@@ -81,7 +82,7 @@
     <h2>4. Network connections and recipients</h2>
     <p>With every internet connection, the respective service technically receives necessary data such as IP address, time, requested address and device/HTTP metadata. RefSupport only establishes connections for the features described below:</p>
     <ul>
-      <li><strong>Apple iCloud/CloudKit:</strong> synchronisation of matches, your own documents, the profile from “My Data”, “Meine Ligen” (My leagues) and the selection of nuLiga sources in the private iCloud database.</li>
+      <li><strong>Apple iCloud/CloudKit:</strong> synchronisation of matches, your own documents, the profile from “My Data”, “Meine Ligen” (My leagues) and the selection of nuLiga sources in the private iCloud database. From version 1.9.6 onwards, this also includes proof of subscription and a copy of handwritten notes.</li>
       <li><strong>Apple App Store/StoreKit:</strong> loading the subscription products, purchase, checking the subscription status and restoring purchases. RefSupport receives the product ID, the verified entitlement status and, where applicable, expiry, revocation and upgrade information, but no credit card or full payment data.</li>
       <li><strong>Apple Maps and routing service:</strong> geocoding of the entered start and venue address and calculation of the driving distance. The current device location is not requested.</li>
       <li><strong><code>www.handball.net</code>:</strong> retrieval of competitions, schedules, teams, venues, officials and the logo/photo files referenced in the responses.</li>
