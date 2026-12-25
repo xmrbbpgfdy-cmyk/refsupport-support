@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Datenschutzerklärung für die App RefLex und ihre Webseiten unter ref-support.de/reflex/.">
+  <meta name="theme-color" content="#101e2d">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Datenschutzerklärung · RefLex</title>
+  <link rel="stylesheet" href="reflex.css?v=20261225a">
+  <link rel="icon" type="image/png" href="app-icon.png">
+  <link rel="apple-touch-icon" href="app-icon.png">
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="top">
+    <a href="./"><img src="bilder/logo.svg" alt="RefLex" width="109" height="28"></a>
+    <nav aria-label="Hauptnavigation">
+      <a href="./#hilfe">Hilfe</a>
+      <a href="./#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="inhalt" class="legal">
+    <h1>Datenschutz&shy;erklärung</h1>
+    <p class="lead">Diese Erklärung gilt für die App RefLex und die RefLex-Seiten unter <code>ref-support.de/reflex/</code>.</p>
+    <p class="meta">Stand 25. Dezember 2026</p>
+
+    <h2>Wer verantwortlich ist</h2>
+    <p>Oliver Frankholz<br>Fedelhören 38<br>28203 Bremen<br>Deutschland</p>
+    <p><a href="mailto:info@ref-support.de">info@ref-support.de</a></p>
+
+    <h2>Welche Daten die App verarbeitet</h2>
+    <h3>Anmeldung und Sitzungsdaten</h3>
+    <p>Für die Anmeldung sendet RefLex deine E-Mail-Adresse und dein Passwort per HTTPS an <code>api.sportlounge.com</code>. Sportlounge liefert deine Benutzer-ID und die zugeordneten Vereine mit Namen und IDs. RefLex sendet die Benutzer-ID und die gewählte Vereins-ID zur Vereinsanmeldung und tauscht die von Sportlounge zurückgegebenen Anmeldekennungen gegen ein Zugriffstoken. Das Token weist deine Sitzung bei späteren API-Anfragen aus.</p>
+    <p>„Angemeldet bleiben“ ist vorausgewählt und lässt sich vor der Anmeldung ausschalten. Mit dieser Option speichert RefLex E-Mail-Adresse, Passwort, Benutzer- und Vereins-ID sowie das Token im sicheren Gerätespeicher. Wenn die Sitzung abläuft, kann RefLex damit erneut bei Sportlounge anmelden. Ohne diese Option bleibt die Sitzung im Arbeitsspeicher der App.</p>
+
+    <h3>Quizze, Fragen und Videos</h3>
+    <p>Mit deiner Sitzung ruft RefLex deine Quizliste, Fragen, Antwortoptionen, den Antwortstatus, verfügbare Lösungen und Videoadressen ab. Beim Öffnen eines Quiz sendet die App die Quiz-ID, die Kennzeichnung für den ersten Aufruf und, soweit vorhanden, die von Sportlounge gelieferten Fragen-IDs. Bei einzelnen Fragen oder Videos fragt sie mit der jeweiligen Fragen- oder Spiel-ID an. <code>campus.sportlounge.com</code> dient dabei als Herkunftsangabe im HTTP-Header. Der API-Aufruf geht an <code>api.sportlounge.com</code>.</p>
+    <p>Der Player lädt die aktuelle und gegebenenfalls die nächste Szene von wechselnden HTTPS-Adressen, die Sportlounge vorgibt. Bei API- und Videoabrufen erhält der jeweilige Server die IP-Adresse, die angeforderte Adresse und technische Anfragedaten. RefLex übergibt dem Player die Videoadresse. Die App fügt der Videoanfrage keine Sportlounge-Zugangsdaten und keinen API-Token als Header hinzu. In Spielvideos können beteiligte Personen erkennbar sein.</p>
+
+    <h3>Freiwilliger Versand von Antworten</h3>
+    <p>Der automatische Versand ist anfangs aus. Du kannst ihn unter „Deine Daten“ einschalten oder eine angebotene Antwort einzeln bestätigen. RefLex kann nur den ersten lokalen Versuch für eine bei Sportlounge noch offene Frage senden. Der Abruf von Quizdaten und Videos funktioniert auch bei ausgeschaltetem Antwortversand.</p>
+    <p>Beim Versand übermittelt RefLex das von Sportlounge gelieferte Fragenobjekt mit den als ausgewählt markierten Antworten, die zugehörige Fragenliste und eine Quiztyp-Kennung. Das Sitzungstoken ordnet den Versand deinem Sportlounge-Konto zu. Die Lehre kann deine Antwort dort voraussichtlich sehen. Schalte den automatischen Versand aus, um deine Einwilligung für die Zukunft zu widerrufen. Bereits gesendete Antworten bleiben davon unberührt.</p>
+
+    <h3>Verlauf, Demo und Regelfragen</h3>
+    <p>RefLex speichert im App-Speicher (AsyncStorage) pro Sportlounge-Benutzer-ID den Szenenverlauf mit Fragen-ID, Zeitpunkt, Auswahl und Ergebnis, gemerkte Szenen mit Titel und Thema, Quiz- und Fragen-IDs sowie die Versandeinstellung und den Versandstatus. Diese Daten dienen dem Weitermachen, der Wiedervorlage und dem Vermeiden doppelter Übermittlungen. Die Demo verwendet einen eigenen lokalen Verlauf und mitgelieferte Videos.</p>
+    <p>Die Regelfragen sind in der App enthalten und gehen ohne Anmeldung und offline. RefLex speichert pro Gerät einen gemeinsamen Lernstand mit Fragen-ID, Lernbox und Zeitpunkt. Abgerufene Quiz- und Szenendaten hält die App zur Wiederverwendung im Arbeitsspeicher. Der Player puffert Videos für die Wiedergabe. RefLex aktiviert keinen dauerhaften Video-Cache und legt keine eigenen Trainingsdateien außerhalb des App-Speichers an.</p>
+
+    <h3>Gerätezugriff, Bibliotheken und Updates</h3>
+    <p>Die App nutzt Internetzugriff, System-Autofill, Videowiedergabe mit Ton und Vibration zur Rückmeldung. In der Android-Konfiguration stehen auch ältere Berechtigungen für den externen Speicher bis Android 12L. Der App-Code fordert sie nicht an und verwendet den externen Speicher nicht für das Training. Die App nutzt Expo und React Native mit Bibliotheken für Wiedergabe, sicheren Gerätespeicher und lokalen App-Speicher. Der App-Code bindet keine Werbe-, Analyse- oder Absturzmeldedienste und keinen Dienst für Updates außerhalb des Stores ein.</p>
+    <p>RefLex erstellt keine eigenen Sicherungskopien und synchronisiert den Lernstand nicht. Für die eigenständige Android-App ist die automatische Cloud-Sicherung ausgeschaltet. Eine direkte Geräteübertragung hängt vom Android-Gerät ab. Auf dem iPhone ist der Anmeldeeintrag an das Gerät gebunden. Die verwendete Speicherbibliothek schließt ihren Speicherordner standardmäßig von Gerätesicherungen aus.</p>
+
+    <h2>Empfänger und Rechtsgrundlagen</h2>
+    <ul>
+      <li>Das von dir angeforderte <strong>Training</strong> beruht auf Art. 6 Abs. 1 lit. b DSGVO. Dazu gehören die lokale Speicherung, die Anmeldung und der Abruf der Quizze und Videos. Bei erkennbaren Personen im Spielvideo beruht die Wiedergabe auf dem berechtigten Interesse am praxisnahen Schiedsrichtertraining im freigegebenen Nutzerkreis (Art. 6 Abs. 1 lit. f DSGVO).</li>
+      <li>Für den <strong>Antwortversand</strong> gilt Art. 6 Abs. 1 lit. a DSGVO, wenn du den Versand einschaltest oder einzeln zustimmst.</li>
+      <li><strong>Sportlounge</strong> ist für die Verarbeitung im eigenen Dienst selbst verantwortlich. Dazu gehören das Konto, die Freigaben und die übermittelten Antworten. Sportlounge gibt auch die Adressen der Video-Hosts vor.</li>
+      <li>Beim Bezug über einen <strong>App-Store</strong> verarbeiten Apple bzw. Google für den jeweiligen Store Kontodaten sowie technische und Download-Daten in eigener Verantwortung. Die Datenschutzinformationen dazu findest du bei <a href="https://www.apple.com/de/legal/privacy/de-ww/">Apple</a> und <a href="https://policies.google.com/privacy?hl=de">Google</a>.</li>
+    </ul>
+    <p>Du brauchst kein Konto für Demo und Regelfragen. Für freigegebene Sportlounge-Szenen ist die Anmeldung erforderlich. Der Antwortversand bleibt freiwillig. Die App bewertet deine Auswahl für das Training. Es gibt keine automatisierten Entscheidungen mit rechtlicher oder ähnlich erheblicher Wirkung.</p>
+
+    <h2>Speicherdauer und Löschen</h2>
+    <p>Abmelden beendet die lokale Sitzung und löscht den Eintrag im sicheren Gerätespeicher. Auf dem iPhone kann der Schlüsselbund-Eintrag nach dem Deinstallieren bestehen bleiben. Der Trainingsverlauf bleibt beim Abmelden erhalten und hat keine automatische Löschfrist. Du kannst ihn in der App löschen.</p>
+    <p>„Meine Daten auf diesem Gerät löschen“ löscht das lokale Training des aktuell geöffneten Kontos oder der Demo, setzt den gemeinsamen Lernstand der Regelfragen zurück und beendet die Sitzung. Andere lokale Konten sind davon ausgenommen. Den Lernstand kannst du auch in der Regelübersicht allein zurücksetzen. An Sportlounge gesendete Antworten und das Sportlounge-Konto bleiben vom lokalen Löschen unberührt. Für deren Speicherdauer und Löschung ist Sportlounge zuständig.</p>
+
+    <h2>Diese Webseiten und GitHub Pages</h2>
+    <p>Die RefLex-Seiten nutzen GitHub Pages für die Auslieferung. GitHub empfängt dazu technische Anfragedaten wie die IP-Adresse und die angeforderte Seite und protokolliert die IP-Adresse auch für Sicherheitszwecke. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Das berechtigte Interesse ist die sichere und zuverlässige Bereitstellung der Seiten. GitHub legt die Aufbewahrung seiner Protokolle nach Betriebs- und Sicherheitsbedarf fest. Die RefLex-Seiten setzen selbst keine Cookies und enthalten keine Reichweitenmessung. Ein Skript auf der Startseite von RefLex bewegt beim Scrollen die Bilder. Es speichert und sendet keine Daten. Weitere Informationen findest du in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+    <p>Wenn du einen der beiden Support-Links in der App antippst, öffnet sich die jeweilige Seite im Systembrowser. RefLex übergibt dabei nur die feste Seitenadresse.</p>
+
+    <h2>Kontakt per E-Mail</h2>
+    <p>Wenn du an <a href="mailto:info@ref-support.de">info@ref-support.de</a> schreibst, verarbeite ich deine Adresse, den Zeitpunkt und den Inhalt deiner Nachricht, um dir zu antworten. Apple stellt das Support-Postfach bereit und verarbeitet diese Daten für Zustellung und Speicherung. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO bei Fragen zur angeforderten App-Nutzung, sonst Art. 6 Abs. 1 lit. f DSGVO für die Bearbeitung deiner Anfrage. Ich lösche die E-Mails nach Abschluss der Bearbeitung, soweit keine gesetzlichen Pflichten entgegenstehen (Art. 6 Abs. 1 lit. c DSGVO).</p>
+
+    <h2>Verarbeitung außerhalb der EU und des EWR</h2>
+    <p>GitHub kann Daten auch in den USA verarbeiten. GitHub nennt das EU-US Data Privacy Framework und für weitere Übermittlungen insbesondere EU-Standardvertragsklauseln. Einzelheiten und Verweise auf die Garantien findest du in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement#internationale-daten%C3%BCbertragungen">Datenschutzerklärung von GitHub</a>.</p>
+    <p>Angaben zu internationalen Übermittlungen durch Apple und Google findest du in deren oben verlinkten Datenschutzerklärungen. Welche Video-Hosts und Serverstandorte Sportlounge im Einzelfall nutzt, hängt von den gelieferten Videoadressen ab. Informationen über Standorte, Speicherdauer und Garantien für diese Verarbeitung erhältst du bei Sportlounge.</p>
+
+    <h2>Deine Rechte</h2>
+    <p>Nach den gesetzlichen Voraussetzungen hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Datenübertragbarkeit (Art. 15 bis 20 DSGVO). Gegen eine Verarbeitung auf Grundlage berechtigter Interessen kannst du aus Gründen deiner besonderen Situation Widerspruch einlegen (Art. 21 DSGVO). Eine Einwilligung kannst du jederzeit mit Wirkung für die Zukunft widerrufen.</p>
+    <p>Schreib dafür an <a href="mailto:info@ref-support.de">info@ref-support.de</a>. Für Daten, die Sportlounge, Apple oder Google in eigener Verantwortung verarbeiten, wende dich direkt an den jeweiligen Anbieter.</p>
+    <p>Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren, zum Beispiel an deinem Wohn- oder Arbeitsort oder am Ort des vermuteten Verstoßes (Art. 77 DSGVO). Für RefLex ist die <a href="https://www.datenschutz.bremen.de/wir-ueber-uns/online-meldungen/beschwerdeformular-15253">Datenschutzaufsicht in Bremen</a> zuständig.</p>
+  </main>
+
+  <footer class="foot">
+    <p>© Oliver Frankholz</p>
+    <nav aria-label="Weitere Informationen">
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="../impressum.html">Impressum</a>
+      <a href="../index.html">RefSupport</a>
+    </nav>
+  </footer>
+</body>
+</html>
