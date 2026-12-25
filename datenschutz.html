@@ -39,7 +39,7 @@
     <p class="eyebrow">Rechtliches</p>
     <h1>Datenschutzerklärung</h1>
     <p class="lead">Diese Erklärung beschreibt die Verarbeitung personenbezogener Daten in der App RefSupport und auf dieser Support-Website. Die RefSupport-App betreibt keinen eigenen Backend-Server und enthält keine Werbung, kein Nutzertracking und keine Analytics- oder Crash-Reporting-Dienste.</p>
-    <p class="meta">Stand: 23. Dezember 2026</p>
+    <p class="meta">Stand: 25. Dezember 2026</p>
 
     <h2>1. Verantwortlicher</h2>
     <p>Oliver Frankholz<br>Fedelhören 38<br>28203 Bremen<br>Deutschland</p>
@@ -77,6 +77,7 @@
       <li><strong>Abgleich:</strong> Spiele, eigene Dokumente, das Profil, „Meine Ligen“ und Einstellungen werden verschlüsselt direkt zwischen deinem PC und Apples CloudKit-Schnittstelle übertragen (<code>api.apple-cloudkit.com</code> und die von Apple gelieferten iCloud-Adressen). Einen eigenen Server von RefSupport gibt es auch hier nicht.</li>
       <li><strong>Abo-Nachweis:</strong> Der von Apple signierte Kaufnachweis enthält unter anderem Produkt, Transaktionsnummern sowie Kauf- und Ablaufdatum, aber keine Zahlungsmittel. Die Windows-App prüft ihn auf deinem PC.</li>
       <li><strong>Handschrift:</strong> Die Kopie deiner Zeichnungen liegt in einem unter Windows lesbaren Vektorformat vor. Sie wird nach dem Löschen des Spiels beim Abgleich entfernt.</li>
+      <li><strong>Kilometer berechnen:</strong> Versionen nach 1.0.1 berechnen die Fahrstrecke für die Reisekostenabrechnung nur, wenn du auf „Kilometer berechnen“ klickst. Apple Karten wird dafür unter Windows nicht genutzt. Die App sendet deine Adresse aus „Meine Daten“ (Straße, Hausnummer, Postleitzahl, Ort) und die Hallenadresse oder, wenn keine hinterlegt ist, den Hallennamen an den Adressdienst Photon von komoot. Anschließend sendet sie die Koordinaten beider Orte an den Routendienst des FOSSGIS e. V. Beide Dienste erhalten dabei auch deine IP-Adresse und die Versionsnummer der App, aber weder deinen Namen noch deine IBAN oder weitere Spieldaten. Der aktuelle Standort wird nicht abgefragt. Im Spiel werden nur die Kilometer gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Wenn du das nicht möchtest, trage die Kilometer von Hand ein.</li>
       <li><strong>Sportlounge und Handball360:</strong> Was in den Abschnitten oben zum Apple-Schlüsselbund steht, gilt unter Windows für verschlüsselte Dateien in deinem Benutzerprofil. Eigene Videodateien bleiben auf dem PC und werden nicht abgeglichen.</li>
       <li><strong>Speicherort:</strong> Spiele, Profil, Dokumente und Sicherungskopien liegen im Windows-Benutzerprofil und werden von RefSupport nicht zusätzlich verschlüsselt. Nutze deshalb ein eigenes, geschütztes Windows-Konto.</li>
       <li><strong>Download:</strong> GitHub stellt die Installationsdatei bereit und verarbeitet dabei Verbindungsdaten wie deine IP-Adresse, siehe Abschnitt 10.</li>
@@ -89,7 +90,9 @@
     <ul>
       <li><strong>Apple iCloud/CloudKit:</strong> Synchronisation von Spielen, eigenen Dokumenten, dem Profil aus „Meine Daten“, „Meine Ligen“ und der Auswahl der nuLiga-Quellen in der privaten iCloud-Datenbank. Ab Version 1.9.6 kommen der Abo-Nachweis und eine Kopie der handschriftlichen Notizen hinzu.</li>
       <li><strong>Apple App Store/StoreKit:</strong> Laden der Aboprodukte, Kauf, Prüfung des Abostatus und Wiederherstellung von Käufen. RefSupport erhält Produkt-ID, verifizierten Berechtigungsstatus und gegebenenfalls Ablauf-, Widerrufs- und Upgrade-Informationen, aber keine Kreditkarten- oder vollständigen Zahlungsdaten.</li>
-      <li><strong>Apple Karten- und Routendienst:</strong> Geocodierung der eingegebenen Start- und Hallenadresse und Berechnung der Fahrstrecke. Der aktuelle Gerätestandort wird nicht abgefragt.</li>
+      <li><strong>Apple Karten- und Routendienst:</strong> nur auf iPad, iPhone und Mac: Geocodierung der eingegebenen Start- und Hallenadresse und Berechnung der Fahrstrecke. Der aktuelle Gerätestandort wird nicht abgefragt.</li>
+      <li><strong><code>photon.komoot.io</code>:</strong> nur Windows-App und nur auf Klick: Umwandlung deiner Adresse und der Hallenadresse in Koordinaten. Betreiber ist die komoot GmbH, Kienberger Allee 4, 12529 Schönefeld (<a href="https://www.komoot.com/privacy">Datenschutzhinweise von komoot</a>). Siehe Abschnitt <a href="#windows">RefSupport für Windows</a>.</li>
+      <li><strong><code>routing.openstreetmap.de</code>:</strong> nur Windows-App und nur auf Klick: Berechnung der Fahrstrecke zwischen den beiden Koordinaten. Betreiber ist der FOSSGIS e. V. Nach dessen Angaben werden Routenanfragen in der Protokolldatei des Servers gespeichert (<a href="https://www.fossgis.de/datenschutzerkl%C3%A4rung/">Datenschutzerklärung des FOSSGIS e. V.</a>). Siehe Abschnitt <a href="#windows">RefSupport für Windows</a>.</li>
       <li><strong><code>www.handball.net</code>:</strong> Abruf von Wettbewerben, Spielplänen, Mannschaften, Spielorten, Offiziellen und den in den Antworten angegebenen Logo-/Foto-Dateien.</li>
       <li><strong><code>embed-api.eui.connect.sportradar.com</code>:</strong> Abruf von Spielplandaten der unterstützten HBL-Wettbewerbe.</li>
       <li><strong><code>hbf-cms.deinsportplatz.de</code>:</strong> Abruf von Spielplan-, Spielort- und Offiziellendaten der unterstützten HBF-Wettbewerbe.</li>
@@ -99,7 +102,7 @@
       <li><strong><code>ref-support.de</code>:</strong> nur Windows-App: Abfrage der neuesten Version, siehe Abschnitt <a href="#windows">RefSupport für Windows</a>.</li>
       <li><strong>Dynamische Medien-Hosts:</strong> Logos und Schiedsrichterfotos werden von den durch die jeweilige Spielplandatenquelle gelieferten HTTPS-Adressen geladen. Sportlounge-Videos werden von der durch Sportlounge gelieferten HTTPS-Video-Adresse gestreamt. Die konkreten Hosts sind in der App nicht fest hinterlegt und können vom Anbieter geändert werden.</li>
     </ul>
-    <p>Apple stellt iCloud/CloudKit-Infrastruktur im Verhältnis zum App-Anbieter als Auftragsverarbeiter beziehungsweise technischer Dienstleister bereit. Soweit Apple Apple-Account-, Sicherheits-, App-Store-, Zahlungs- und Abonnementdaten für eigene Zwecke und aufgrund eigener Apple-Vertragsbedingungen verarbeitet, handelt Apple als eigener Verantwortlicher. Entsprechendes gilt für die unabhängige Verarbeitung durch die Betreiber der optional aufgerufenen Sportdaten- und Videodienste. Weitere Informationen enthält die <a href="https://www.apple.com/legal/privacy/de-ww/">Datenschutzrichtlinie von Apple</a>.</p>
+    <p>Apple stellt iCloud/CloudKit-Infrastruktur im Verhältnis zum App-Anbieter als Auftragsverarbeiter beziehungsweise technischer Dienstleister bereit. Soweit Apple Apple-Account-, Sicherheits-, App-Store-, Zahlungs- und Abonnementdaten für eigene Zwecke und aufgrund eigener Apple-Vertragsbedingungen verarbeitet, handelt Apple als eigener Verantwortlicher. Entsprechendes gilt für die unabhängige Verarbeitung durch die Betreiber der optional aufgerufenen Sportdaten-, Video-, Adress- und Routendienste. Weitere Informationen enthält die <a href="https://www.apple.com/legal/privacy/de-ww/">Datenschutzrichtlinie von Apple</a>.</p>
     <p>Je nach Standort und Infrastruktur des jeweiligen Dienstes können Daten außerhalb der EU/des EWR verarbeitet werden. Für eine solche Übermittlung gelten die vom jeweiligen Anbieter veröffentlichten Garantien, insbesondere ein Angemessenheitsbeschluss oder geeignete vertragliche Garantien, soweit erforderlich.</p>
 
     <h2>5. Geräteberechtigungen</h2>
@@ -132,6 +135,7 @@
       <li>Sportlounge-Zugangsdaten bleiben bei aktivierter Option „Angemeldet bleiben“ bis zum Abmelden oder anderweitigen Löschen des Schlüsselbund-Eintrags gespeichert.</li>
       <li>Einträge im lokalen Diagnose-Protokoll werden nach 7 Tagen automatisch entfernt.</li>
       <li>In iCloud gespeicherte Nutzinhalte bleiben bis zur Löschung in der App oder der Verwaltung des eigenen iCloud-Kontos gespeichert. Technische Löschvermerke besitzen keine automatische Ablauffrist.</li>
+      <li>Wie lange komoot und der FOSSGIS e. V. die Anfragen zur Kilometerberechnung aus der Windows-App speichern, bestimmen diese Betreiber. RefSupport hat darauf keinen Einfluss.</li>
       <li>Support-E-Mails werden gelöscht, sobald das Anliegen abschließend bearbeitet ist und keine gesetzlichen Aufbewahrungs- oder Nachweispflichten entgegenstehen.</li>
     </ul>
 
