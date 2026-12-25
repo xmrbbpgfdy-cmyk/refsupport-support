@@ -158,7 +158,7 @@ a:hover {
   background: color-mix(in srgb, var(--text) 7%, transparent);
 }
 
-.site-nav a[aria-current="page"] {
+.site-nav a[aria-current] {
   color: var(--accent-strong);
   background: var(--accent-soft);
 }
@@ -642,7 +642,7 @@ details,
   background: rgb(13 24 38 / 96%);
 }
 
-.site-nav a[aria-current="page"] {
+.site-nav a[aria-current] {
   color: #fff;
   background: rgb(255 255 255 / 14%);
 }
@@ -1197,6 +1197,42 @@ details,
 }
 
 /* Release history */
+
+.platform-nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 0.4rem;
+  max-width: 26rem;
+  margin-block: 1.25rem;
+  padding: 0.35rem;
+  background: var(--surface-soft);
+  border-radius: 1.1rem;
+}
+
+.platform-nav a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 0.8rem;
+  color: var(--text);
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.platform-nav a:hover {
+  background: color-mix(in srgb, var(--surface) 60%, transparent);
+}
+
+.platform-nav a[aria-current="page"] {
+  color: var(--accent);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
 
 .release-summary h2 {
   margin-top: 0;
