@@ -49,10 +49,11 @@
         <li><a href="#voraussetzungen">Das brauchst du</a></li>
         <li><a href="#erster-start">Erster Start und Abo</a></li>
         <li><a href="#meine-daten">„Meine Daten“ ausfüllen</a></li>
-        <li><a href="#icloud">iCloud-Abgleich prüfen</a></li>
+        <li><a href="#icloud">Konto und Abgleich</a></li>
         <li><a href="#spiel-anlegen">Das erste Spiel anlegen</a></li>
         <li><a href="#modus">Spiel öffnen und Modus wählen</a></li>
         <li><a href="#coaching">Coach-Modus: Spiel beobachten</a></li>
+        <li><a href="#beobachtungsbogen">Beobachtungsbogen ausfüllen</a></li>
         <li><a href="#delegierte">Delegiertenmodus: Spiel leiten</a></li>
         <li><a href="#nach-dem-spiel">Nach dem Spiel: Berichte und Abrechnung</a></li>
         <li><a href="#analyse">Analyse und Sportlounge-Video</a></li>
@@ -69,8 +70,9 @@
         <h2 id="voraussetzungen">1. Das brauchst du</h2>
         <ul>
           <li><strong>Ein iPad, einen Mac oder ein iPhone.</strong> RefSupport läuft auf dem iPad (ab iPadOS 17), auf dem Mac (ab macOS 14) und auf dem iPhone (ab iOS 17). Auf dem iPhone steht der Coach-/Beobachtermodus zur Verfügung: Du verwaltest Spiele und erfasst Szenen mit Bewertungen und Kommentaren. Delegierten- und Analysemodus nutzt du auf iPad und Mac.</li>
-          <li><strong>Deinen Apple Account.</strong> Über ihn läuft das Abonnement „RefSupport Pro“ und – wenn du bei iCloud angemeldet bist – der Abgleich zwischen deinen Geräten.</li>
-          <li><strong>Internet für die Einrichtung.</strong> Abo-Abschluss, Liga-Import und iCloud-Abgleich brauchen eine Verbindung. Deine Spiele und Dokumente liegen danach auf dem Gerät und bleiben in der Halle auch offline verfügbar.</li>
+          <li><strong>Deinen Apple Account.</strong> Über ihn läuft das Abonnement „RefSupport Pro“.</li>
+          <li><strong>Ein Konto für den Abgleich.</strong> Deine Spiele werden über Apple (iCloud) zwischen deinen Geräten abgeglichen. Google (Google Drive) folgt demnächst. Mehr dazu in <a href="#icloud">Schritt 4</a>.</li>
+          <li><strong>Internet für die Einrichtung.</strong> Abo-Abschluss, Liga-Import und Abgleich brauchen eine Verbindung. Deine Spiele und Dokumente liegen danach auf dem Gerät und bleiben in der Halle auch offline verfügbar.</li>
           <li><strong>Optional: Apple Pencil</strong> für handschriftliche Notizen und ein <strong>Sportlounge-Konto</strong>, wenn du Spielvideos in der Analyse nutzen möchtest.</li>
         </ul>
         <p>Für die Nachbereitung am PC gibt es <a href="windows.html">RefSupport für Windows (Beta)</a> ab Windows 10. Damit dein Abo dort erkannt wird, wähle in RefSupport ab Version 1.9.6 auf iPad, iPhone oder Mac unter „Meine Daten“ einmal „Jetzt synchronisieren“.</p>
@@ -108,18 +110,54 @@
         </ol>
         <p>Im selben Fenster findest du später auch „Jetzt synchronisieren“, den Abschnitt „Abo“ mit „Abo verwalten“ und „Käufe wiederherstellen“ sowie „Hilfe &amp; Rechtliches“.</p>
         <div class="notice">
-          <p><strong>Gut zu wissen:</strong> Deine Profildaten (Name, Adresse, IBAN) werden wie deine Spiele über iCloud zwischen deinen Geräten abgeglichen, wenn du überall mit demselben Apple Account angemeldet bist. Ohne iCloud trägst du sie auf jedem Gerät einzeln ein.</p>
+          <p><strong>Gut zu wissen:</strong> Deine Profildaten (Name, Adresse, IBAN) werden wie deine Spiele zwischen deinen Geräten abgeglichen, wenn du überall mit demselben Apple Account bei iCloud angemeldet bist. Ohne iCloud trägst du sie auf jedem Gerät einzeln ein.</p>
         </div>
       </section>
 
       <section aria-labelledby="icloud">
-        <h2 id="icloud">4. iCloud-Abgleich prüfen</h2>
-        <p>Für den Abgleich musst du in RefSupport nichts einschalten. Bist du auf dem Gerät bei iCloud angemeldet, gleicht die App deine Spiele und eigenen Dokumente über dein privates iCloud-Konto zwischen deinen RefSupport-Geräten ab. Alles bleibt zusätzlich offline auf dem Gerät gespeichert.</p>
+        <h2 id="icloud">4. Konto und Abgleich</h2>
+        <p>RefSupport speichert deine Spiele, Dokumente und „Meine Daten“ auf dem Gerät und gleicht sie über dein eigenes Konto mit deinen anderen Geräten ab. Heute nutzt du dafür <strong>Apple (iCloud)</strong>. Die Anmeldung mit <strong>Google (Google Drive)</strong> kommt demnächst dazu.</p>
+        <figure class="shot guide-shot video-frame">
+          <video controls playsinline preload="none" width="1920" height="1080" poster="media/refsupport-anmeldung-poster.jpg">
+            <source src="media/refsupport-anmeldung.mp4" type="video/mp4">
+            <a href="media/refsupport-anmeldung.mp4">Video herunterladen (MP4)</a>
+          </video>
+          <figcaption>Video: Konto in RefSupport auf dem iPad (0:28). Die Google-Anmeldung im Video kommt demnächst.</figcaption>
+        </figure>
+
+        <h3 id="apple-anmeldung">Mit Apple (iCloud)</h3>
+        <p>Auf iPhone, iPad und Mac meldest du dich in RefSupport nicht extra an. Die App verwendet das iCloud-Konto deines Geräts.</p>
         <ol class="steps">
           <li>Prüfe in den Einstellungen deines Geräts, dass du mit deinem Apple Account bei iCloud angemeldet bist.</li>
-          <li>Öffne in RefSupport „Meine Daten“. Im Abschnitt <strong>„Spiele &amp; Dokumente“</strong> siehst du den Stand der iCloud-Synchronisierung.</li>
+          <li>Öffne in RefSupport „Meine Daten“. Unter <strong>„iCloud-Synchronisierung“</strong> siehst du den Stand. Ab Version 1.9.7 steht unter <strong>„Konto“</strong> außerdem „Angemeldet mit: Apple (iCloud)“.</li>
           <li>Mit <strong>„Jetzt synchronisieren“</strong> stößt du den Abgleich bei Bedarf von Hand an – zum Beispiel, bevor du in die Halle fährst.</li>
         </ol>
+        <figure class="shot guide-shot">
+          <a href="images/konto-apple-ipad.jpg"><img src="images/konto-apple-ipad.jpg" alt="„Meine Daten“ auf dem iPad: Im Abschnitt „Konto“ steht „Angemeldet mit Apple (iCloud)“, darunter „Mit Google anmelden“" width="1600" height="1200" loading="lazy"></a>
+          <figcaption>„Meine Daten“ → „Konto“: Hier ist Apple (iCloud) aktiv. Vorschau auf Version 1.9.7.</figcaption>
+        </figure>
+
+        <h3 id="google-anmeldung">Mit Google (Google Drive) – demnächst</h3>
+        <p><strong>Demnächst verfügbar:</strong> Auf iPhone, iPad und Mac kommt die Google-Anmeldung mit Version 1.9.7. Du findest sie dann in „Meine Daten“ unter „Konto“. Deine Daten liegen dabei in einem verborgenen Ordner in deinem eigenen Google Drive.</p>
+        <p>Es wird immer nur ein Konto aktiv sein, Apple oder Google. Zwischen beiden wird nichts übertragen.</p>
+        <figure class="shot guide-shot">
+          <a href="images/konto-google-ipad.jpg"><img src="images/konto-google-ipad.jpg" alt="Vorschau: „Meine Daten“ auf dem iPad, angemeldet mit Google" width="1600" height="1200" loading="lazy"></a>
+          <figcaption>Vorschau auf Version 1.9.7: angemeldet mit Google. Die Adresse im Bild ist ein Beispiel.</figcaption>
+        </figure>
+        <h3 id="windows-anmeldung">Unter Windows</h3>
+        <ol class="steps">
+          <li>Wähle beim ersten Start <strong>„Mit Apple anmelden“</strong>.</li>
+          <li>Melde dich im Fenster von Apple mit dem Apple Account an, den du auch auf deinen anderen Geräten für iCloud verwendest.</li>
+        </ol>
+        <figure class="shot guide-shot">
+          <a href="images/konto-windows.jpg"><img src="images/konto-windows.jpg" alt="Startseite der Windows-App mit „Mit Apple anmelden“ und „Ohne Anmeldung starten“" width="1600" height="720" loading="lazy"></a>
+          <figcaption>RefSupport für Windows: Anmeldung beim ersten Start.</figcaption>
+        </figure>
+        <p>Mit Google kannst du dich unter Windows derzeit noch nicht anmelden. Alles Weitere steht auf der Seite <a href="windows.html">RefSupport für Windows</a>.</p>
+
+        <div class="notice">
+          <p><strong>Wichtig:</strong> Verwende auf allen Geräten denselben Apple Account, damit du überall dieselben Spiele siehst.</p>
+        </div>
       </section>
 
       <section aria-labelledby="spiel-anlegen">
@@ -178,9 +216,9 @@
           <dt>„Coach / Beobachter“</dt>
           <dd>Für die Schiedsrichterbeobachtung: Spieluhr, Spielstand und Beobachtungen mit Kategorie und Bewertung. Weiter bei <a href="#coaching">Schritt 7</a>.</dd>
           <dt>„Delegierter“</dt>
-          <dd>Für technische Delegierte: Kader, Ereignis-Timeline mit Toren und Strafen, Checklisten und Spielsituationen. Weiter bei <a href="#delegierte">Schritt 8</a>.</dd>
+          <dd>Für technische Delegierte: Kader, Ereignis-Timeline mit Toren und Strafen, Checklisten und Spielsituationen. Weiter bei <a href="#delegierte">Schritt 9</a>.</dd>
           <dt>„Analyse“</dt>
-          <dd>Öffnet das Spiel direkt im Auswertungsmodus, zum Beispiel für die Videoauswertung nach dem Spiel. Siehe <a href="#analyse">Schritt 10</a>.</dd>
+          <dd>Öffnet das Spiel direkt im Auswertungsmodus, zum Beispiel für die Videoauswertung nach dem Spiel. Siehe <a href="#analyse">Schritt 11</a>.</dd>
         </dl>
         <div class="notice">
           <p><strong>Tipp:</strong> Die Abfrage erscheint vor dem ersten Öffnen eines Spiels. Überlege dir deshalb vorher, in welcher Funktion du das Spiel begleitest.</p>
@@ -225,20 +263,68 @@
           <p><strong>Vorsicht bei „Zurücksetzen“:</strong> Zeit, Spielstand und das komplette Protokoll werden gelöscht. Das lässt sich nicht rückgängig machen.</p>
         </div>
 
-        <h3 id="beobachtungsbogen">Beobachtungsbogen ausfüllen</h3>
-        <p>Nach dem Spiel tippst du in der Spielübersicht auf <strong>„Bogen ausfüllen“</strong>. Kopfdaten wie Mannschaften, Ergebnis und Schiedsrichter kommen aus dem Spiel; über „Kopfdaten bearbeiten“ ergänzt du z. B. deinen Namen als Beobachter.</p>
-        <ul>
-          <li><strong>Vorderseite:</strong> Links stehen die Kriterien A1–A8 und B1–B4. Zu jedem Kriterium siehst du deine Szenen zusammengefasst (richtig/falsch gegeben bzw. nicht gegeben, unklar); ein Tipp auf eine Zahl filtert die Liste. Die Punkte vergibst du per Tipp, Mängelhauptgruppe und ursächlichen Fehler markierst du darunter. Ein Hinweis erinnert dich, wenn bei niedrigen Punkten Mängel fehlen.</li>
-          <li><strong>Schwierige Spielleitung:</strong> Der Schalter markiert die Spielleitung als schwierig. Einen Extrapunkt vergibst du selbst bei den Punkten – die App rechnet nichts um.</li>
-          <li><strong>Rückseite:</strong> Gesamteindruck, Stärken und Schwächen (regeltechnisch und persönlich) sowie weitere Hinweise.</li>
-          <li><strong>Abschluss:</strong> „Bericht erstellen“ speichert den Beobachterbericht als Excel-Datei (.xlsx), „Excel erstellen“ den Szenen-Export mit dem zusätzlichen Blatt „Beobachtungsbogen“. Jeden Text kopierst du einzeln und fügst ihn ins Online-Formular ein; danach markierst du den Bogen als online eingetragen.</li>
-          <li><strong>Checkliste:</strong> In der Spielübersicht hakst du „Gespräch geführt“, „Online eingetragen“ und „Abgerechnet“ ab; die Filter oben zeigen, welche Bögen noch offen sind.</li>
-        </ul>
-        <p>Das eigene Logo für den Bericht wählst du in „Meine Daten“. Auf dem iPhone öffnest du den Bogen nach Spielende aus der Live-Ansicht oder über das Kontextmenü in der Spielliste.</p>
+        <p>Nach dem Spiel geht es mit dem <a href="#beobachtungsbogen">Beobachtungsbogen in Schritt 8</a> weiter.</p>
+      </section>
+
+      <section aria-labelledby="beobachtungsbogen">
+        <h2 id="beobachtungsbogen">8. Beobachtungsbogen ausfüllen</h2>
+        <p>Nach einem Spiel im Coach-Modus füllst du den Beobachtungsbogen direkt in RefSupport aus. Deine Szenen aus dem Spiel sind den Kriterien schon zugeordnet, wenn du ihnen eine Kategorie gegeben hast.</p>
+        <figure class="shot guide-shot video-frame">
+          <video controls playsinline preload="none" width="1920" height="1080" poster="media/refsupport-beobachtungsbogen-poster.jpg">
+            <source src="media/refsupport-beobachtungsbogen.mp4" type="video/mp4">
+            <a href="media/refsupport-beobachtungsbogen.mp4">Video herunterladen (MP4)</a>
+          </video>
+          <figcaption>Video: Beobachtungsbogen auf dem iPad (0:43).</figcaption>
+        </figure>
+
+        <h3>Bogen öffnen und Kopfdaten prüfen</h3>
+        <ol class="steps">
+          <li>Tippe in der Spielübersicht auf <strong>„Bogen ausfüllen“</strong>. Auf dem iPhone öffnest du den Bogen nach Spielende aus der Live-Ansicht oder über das Kontextmenü in der Spielliste.</li>
+          <li>Mannschaften, Ergebnis und Schiedsrichter kommen aus dem Spiel. Über <strong>„Kopfdaten bearbeiten“</strong> korrigierst du sie und ergänzt zum Beispiel deinen Namen als Beobachter.</li>
+        </ol>
+
+        <h3>Vorderseite: Punkte vergeben</h3>
+        <ol class="steps">
+          <li>Wähle ein Kriterium: <strong>A1–A8</strong> unter „Spielregeln“ oder <strong>B1–B4</strong> unter „Persönlicher Eindruck“. Du siehst dazu deine Szenen zusammengefasst: richtig oder falsch gegeben bzw. nicht gegeben sowie unklar. Ein Tipp auf eine Kachel filtert die Liste.</li>
+          <li>Vergib die <strong>Punkte</strong> per Tipp. Die Gesamtpunktzahl oben rechts zählt mit.</li>
+          <li>Markiere darunter Mängelhauptgruppe und ursächlichen Fehler. Ein Hinweis erinnert dich, wenn bei niedrigen Punkten Mängel fehlen.</li>
+          <li>Mit <strong>„Weiter zu …“</strong> springst du zum nächsten Kriterium.</li>
+        </ol>
+        <figure class="shot guide-shot">
+          <a href="images/beobachtungsbogen-ipad.jpg"><img src="images/beobachtungsbogen-ipad.jpg" alt="Vorderseite des Beobachtungsbogens mit Kriterien, Szenen, Punkten und Gesamtpunktzahl" width="1600" height="1200" loading="lazy"></a>
+          <figcaption>Vorderseite: links die Kriterien, rechts Szenen, Punkte und Mängel.</figcaption>
+        </figure>
+        <p><strong>Schwierige Spielleitung:</strong> Der Schalter markiert die Spielleitung als schwierig. Einen Extrapunkt vergibst du selbst bei den Punkten – die App rechnet nichts um.</p>
+
+        <h3>Rückseite: Texte schreiben</h3>
+        <p>Auf der Rückseite hältst du Spielcharakter und Gesamteindruck, Stärken und Schwächen (regeltechnisch und persönlich) sowie weitere Hinweise fest.</p>
+        <figure class="shot guide-shot">
+          <a href="images/bogen-rueckseite-ipad.jpg"><img src="images/bogen-rueckseite-ipad.jpg" alt="Rückseite des Beobachtungsbogens mit Textfeldern für Stärken, Schwächen und Hinweise" width="1600" height="1200" loading="lazy"></a>
+          <figcaption>Rückseite: Gesamteindruck, Stärken, Schwächen und Hinweise.</figcaption>
+        </figure>
+
+        <h3>Abschluss: Bericht und Online-Formular</h3>
+        <ol class="steps">
+          <li><strong>„Bericht erstellen“</strong> speichert den Beobachterbericht als Excel-Datei (.xlsx). <strong>„Excel erstellen“</strong> speichert den Szenen-Export mit dem zusätzlichen Blatt „Beobachtungsbogen“. Beides geht auch, wenn noch etwas offen ist.</li>
+          <li>Kopiere jeden Text mit <strong>„Kopieren“</strong> und füge ihn ins Online-Formular ein.</li>
+          <li>Tippe danach auf <strong>„Als online eingetragen markieren“</strong>.</li>
+        </ol>
+        <figure class="shot guide-shot">
+          <a href="images/bogen-abschluss-ipad.jpg"><img src="images/bogen-abschluss-ipad.jpg" alt="Abschluss des Beobachtungsbogens mit „Bericht erstellen“, „Excel erstellen“ und Texten zum Kopieren" width="1600" height="1094" loading="lazy"></a>
+          <figcaption>Abschluss: Bericht erstellen und Texte einzeln kopieren.</figcaption>
+        </figure>
+        <p>Das Logo für den Bericht wählst du in „Meine Daten“ unter „Logo für den Beobachtungsbogen“.</p>
+
+        <h3>Checkliste: Was ist noch offen?</h3>
+        <p>In der Spielübersicht hakst du „Gespräch geführt“, „Online eingetragen“ und „Abgerechnet“ ab. Die Filter oben zeigen, welche Bögen noch offen, in Arbeit, fertig oder eingetragen sind.</p>
+        <figure class="shot guide-shot">
+          <a href="images/bogen-checkliste-ipad.jpg"><img src="images/bogen-checkliste-ipad.jpg" alt="Spielübersicht mit Filtern für den Bogenstand und der Checkliste zum Spiel" width="1600" height="734" loading="lazy"></a>
+          <figcaption>Spielübersicht mit Filtern und Checkliste.</figcaption>
+        </figure>
       </section>
 
       <section aria-labelledby="delegierte">
-        <h2 id="delegierte">8. Delegiertenmodus: Spiel leiten</h2>
+        <h2 id="delegierte">9. Delegiertenmodus: Spiel leiten</h2>
         <p class="video-link"><a href="index.html#videos">▶ Video: Delegiertenmodus (1:12)</a></p>
 
         <h3>Vor dem Spiel: Kader erfassen</h3>
@@ -296,7 +382,7 @@
       </section>
 
       <section aria-labelledby="nach-dem-spiel">
-        <h2 id="nach-dem-spiel">9. Nach dem Spiel: Berichte und Abrechnung</h2>
+        <h2 id="nach-dem-spiel">10. Nach dem Spiel: Berichte und Abrechnung</h2>
         <p>Gehe zurück zu „Meine Spiele“. Über das Aktionsmenü in der Zeile deines Spiels (oder durch langes Drücken auf das Spiel, am Mac per Rechtsklick) erreichst du alle Ausgaben:</p>
         <dl>
           <dt>„Spielprotokoll (PDF)“</dt>
@@ -328,7 +414,7 @@
       </section>
 
       <section aria-labelledby="analyse">
-        <h2 id="analyse">10. Analyse und Sportlounge-Video</h2>
+        <h2 id="analyse">11. Analyse und Sportlounge-Video</h2>
         <p class="video-link"><a href="index.html#videos">▶ Video: Analyse auf dem Mac (0:38)</a></p>
         <p>In der Analyse arbeitest du dein Spiel nach: Du gehst die erfassten Szenen durch, ergänzt Kommentare und springst – wenn ein Sportlounge-Video hinterlegt ist – direkt an die passende Stelle im Video.</p>
         <ol class="steps">
@@ -355,7 +441,7 @@
       </section>
 
       <section aria-labelledby="sportlounge-upload">
-        <h2 id="sportlounge-upload">11. Szenen in die Sportlounge hochladen</h2>
+        <h2 id="sportlounge-upload">12. Szenen in die Sportlounge hochladen</h2>
         <p>Aus deinen Analyseszenen erstellt Sportlounge Clips mit automatisch erzeugten Titeln und deinen Kommentaren. Der Upload steht in der Sportlounge-Analyse auf iPad und Mac zur Verfügung.</p>
         <ol class="steps">
           <li><strong>Spiel vorbereiten:</strong> Öffne die Sportlounge-Analyse des Spiels und tippe auf die <strong>Wolke mit Pfeil nach oben</strong>. Du brauchst einen Sportlounge-Link mit numerischer Spiel-ID und musst bei Sportlounge angemeldet sein.</li>
@@ -367,7 +453,7 @@
       </section>
 
       <section aria-labelledby="dokumente">
-        <h2 id="dokumente">12. Dokumente offline bereithalten</h2>
+        <h2 id="dokumente">13. Dokumente offline bereithalten</h2>
         <p>Über <strong>„Dokumente“</strong> in „Meine Spiele“ (am Mac ⇧⌘D) hast du Regelwerke und eigene Unterlagen auch ohne Netz in der Halle dabei.</p>
         <ul>
           <li><strong>„Standarddokumente“</strong> bringt die App bereits mit.</li>
@@ -378,7 +464,7 @@
       </section>
 
       <section aria-labelledby="ordnung">
-        <h2 id="ordnung">13. Spiele suchen, archivieren, löschen</h2>
+        <h2 id="ordnung">14. Spiele suchen, archivieren, löschen</h2>
         <ul>
           <li><strong>Suchen:</strong> Das Suchfeld in „Meine Spiele“ findet Spiele nach Verein, Halle, Schiedsrichter oder Datum.</li>
           <li><strong>Archivieren:</strong> Erledigte Spiele verschiebst du über das Aktionsmenü oder per Wischen mit „Archivieren“ aus der aktiven Liste. Über den Umschalter <strong>„Aktiv“ / „Archiv“</strong> wechselst du die Ansicht; „Aus Archiv holen“ bringt ein Spiel zurück.</li>
@@ -387,7 +473,7 @@
       </section>
 
       <section aria-labelledby="probleme">
-        <h2 id="probleme">14. Wenn etwas nicht klappt</h2>
+        <h2 id="probleme">15. Wenn etwas nicht klappt</h2>
         <div class="faq">
           <details>
             <summary>Ich sehe wieder die Abo-Seite, obwohl ich ein Abo habe.</summary>
@@ -395,7 +481,7 @@
           </details>
           <details>
             <summary>Meine Spiele fehlen auf dem zweiten Gerät.</summary>
-            <p>Prüfe auf beiden Geräten, ob du bei iCloud angemeldet bist und Internet hast. Öffne danach „Meine Daten“ und tippe auf „Jetzt synchronisieren“. Lokale Inhalte bleiben auf dem Gerät erhalten, auch wenn iCloud vorübergehend nicht erreichbar ist.</p>
+            <p>Prüfe auf beiden Geräten, ob du mit demselben Apple Account bei iCloud angemeldet bist und Internet hast. Öffne danach „Meine Daten“ und tippe auf „Jetzt synchronisieren“. Lokale Inhalte bleiben auf dem Gerät erhalten, auch wenn der Abgleich vorübergehend nicht möglich ist.</p>
           </details>
           <details>
             <summary>Der Spielplan lässt sich nicht laden.</summary>
