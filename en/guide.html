@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="light dark">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' https://ref-support.goatcounter.com; style-src 'self'; img-src 'self' data: https://ref-support.goatcounter.com; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
   <title>Guide · RefSupport</title>
-  <link rel="stylesheet" href="../styles.css?v=20261225a">
+  <link rel="stylesheet" href="../styles.css?v=20261227a">
   <link rel="icon" type="image/png" href="../images/app-icon-64.png">
   <link rel="apple-touch-icon" href="../images/app-icon-180.png">
   <link rel="alternate" hreflang="de" href="../anleitung.html">
@@ -49,10 +49,11 @@
         <li><a href="#requirements">What you need</a></li>
         <li><a href="#first-launch">First launch and subscription</a></li>
         <li><a href="#my-data">Fill in “Meine Daten”</a></li>
-        <li><a href="#icloud">Check iCloud sync</a></li>
+        <li><a href="#icloud">Account and sync</a></li>
         <li><a href="#create-match">Create your first match</a></li>
         <li><a href="#mode">Open the match and choose a mode</a></li>
         <li><a href="#coaching">Coach mode: observing a match</a></li>
+        <li><a href="#observation-sheet">Fill in the observation sheet</a></li>
         <li><a href="#delegate">Delegate mode: running a match</a></li>
         <li><a href="#after-match">After the match: reports and expenses</a></li>
         <li><a href="#analysis">Analysis and Sportlounge video</a></li>
@@ -73,8 +74,9 @@
         <h2 id="requirements">1. What you need</h2>
         <ul>
           <li><strong>An iPad, a Mac or an iPhone.</strong> RefSupport runs on iPad (iPadOS 17 or later), Mac (macOS 14 or later) and iPhone (iOS 17 or later). On iPhone, coach/observer mode is available: manage matches and record scenes with ratings and comments. Use delegate and analysis modes on iPad and Mac.</li>
-          <li><strong>Your Apple Account.</strong> It is used for the “RefSupport Pro” subscription and, if you are signed in to iCloud, for syncing between your devices.</li>
-          <li><strong>Internet access for setup.</strong> Subscribing, importing league fixtures and iCloud sync need a connection. Your matches and documents are then stored on the device and remain available offline in the arena.</li>
+          <li><strong>Your Apple Account.</strong> It is used for the “RefSupport Pro” subscription.</li>
+          <li><strong>One account for syncing.</strong> Your matches are synced between your devices through Apple (iCloud). Google (Google Drive) is coming soon. See <a href="#icloud">step 4</a>.</li>
+          <li><strong>Internet access for setup.</strong> Subscribing, importing league fixtures and syncing need a connection. Your matches and documents are then stored on the device and remain available offline in the arena.</li>
           <li><strong>Optional: Apple Pencil</strong> for handwritten notes, and a <strong>Sportlounge account</strong> if you want to use match videos in the analysis.</li>
         </ul>
         <p>For post-match work on a PC, you can use <a href="windows.html">RefSupport for Windows (Beta)</a> on Windows 10 or later. To let Windows recognise your subscription, open RefSupport 1.9.6 or later on your iPad, iPhone or Mac and choose “Jetzt synchronisieren” (sync now) once under “Meine Daten” (My Data).</p>
@@ -112,18 +114,54 @@
         </ol>
         <p>The same window later also offers “Jetzt synchronisieren” (Sync now), the “Abo” section with “Abo verwalten” and “Käufe wiederherstellen”, and “Hilfe &amp; Rechtliches” (Help &amp; legal).</p>
         <div class="notice">
-          <p><strong>Good to know:</strong> Like your matches, your profile details (name, address, IBAN) are synchronized between your devices via iCloud when you are signed in with the same Apple Account everywhere. Without iCloud, enter them on each device.</p>
+          <p><strong>Good to know:</strong> Like your matches, your profile details (name, address, IBAN) are synchronized between your devices when you are signed in to iCloud with the same Apple Account everywhere. Without iCloud, enter them on each device.</p>
         </div>
       </section>
 
       <section aria-labelledby="icloud">
-        <h2 id="icloud">4. Check iCloud sync</h2>
-        <p>You do not need to switch anything on in RefSupport. If you are signed in to iCloud on the device, the app syncs your matches and your own documents between your RefSupport devices through your private iCloud account. Everything also stays stored offline on the device.</p>
+        <h2 id="icloud">4. Account and sync</h2>
+        <p>RefSupport stores your matches, documents and “Meine Daten” on the device and syncs them with your other devices through your own account. Today you use <strong>Apple (iCloud)</strong> for this. Signing in with <strong>Google (Google Drive)</strong> is coming soon.</p>
+        <figure class="shot guide-shot video-frame">
+          <video controls playsinline preload="none" width="1920" height="1080" poster="../media/refsupport-anmeldung-poster.jpg">
+            <source src="../media/refsupport-anmeldung.mp4" type="video/mp4">
+            <a href="../media/refsupport-anmeldung.mp4">Download video (MP4)</a>
+          </video>
+          <figcaption>Video: your account in RefSupport on iPad (0:28, in German). The Google sign-in shown in the video is coming soon.</figcaption>
+        </figure>
+
+        <h3 id="apple-sign-in">With Apple (iCloud)</h3>
+        <p>On iPhone, iPad and Mac there is no separate sign-in in RefSupport. The app uses the iCloud account of your device.</p>
         <ol class="steps">
           <li>In your device's settings, check that you are signed in to iCloud with your Apple Account.</li>
-          <li>Open “Meine Daten” in RefSupport. The <strong>“Spiele &amp; Dokumente”</strong> (Matches &amp; documents) section shows the iCloud sync status.</li>
+          <li>Open “Meine Daten” in RefSupport. <strong>“iCloud-Synchronisierung”</strong> (iCloud sync) shows the status. From version 1.9.7, <strong>“Konto”</strong> (Account) also shows “Angemeldet mit: Apple (iCloud)” (Signed in with).</li>
           <li>Use <strong>“Jetzt synchronisieren”</strong> (Sync now) to trigger a sync manually if needed, for example before you leave for the arena.</li>
         </ol>
+        <figure class="shot guide-shot">
+          <a href="../images/konto-apple-ipad.jpg"><img src="../images/konto-apple-ipad.jpg" alt="“Meine Daten” on iPad: the “Konto” section shows Apple (iCloud) with “Mit Google anmelden” below" width="1600" height="1200" loading="lazy"></a>
+          <figcaption>“Meine Daten” → “Konto”: Apple (iCloud) is active here. Preview of version 1.9.7.</figcaption>
+        </figure>
+
+        <h3 id="google-sign-in">With Google (Google Drive) – coming soon</h3>
+        <p><strong>Coming soon:</strong> Google sign-in arrives on iPhone, iPad and Mac with version 1.9.7. You will find it in “Meine Daten” under “Konto” (Account). Your data will be kept in a hidden folder in your own Google Drive.</p>
+        <p>Only one account will be active at a time, Apple or Google. Nothing is transferred between the two.</p>
+        <figure class="shot guide-shot">
+          <a href="../images/konto-google-ipad.jpg"><img src="../images/konto-google-ipad.jpg" alt="Preview: “Meine Daten” on iPad, signed in with Google" width="1600" height="1200" loading="lazy"></a>
+          <figcaption>Preview of version 1.9.7: signed in with Google. The address shown is an example.</figcaption>
+        </figure>
+        <h3 id="windows-sign-in">On Windows</h3>
+        <ol class="steps">
+          <li>On first launch, choose <strong>“Mit Apple anmelden”</strong> (Sign in with Apple).</li>
+          <li>In Apple's window, sign in with the Apple Account you also use for iCloud on your other devices.</li>
+        </ol>
+        <figure class="shot guide-shot">
+          <a href="../images/konto-windows.jpg"><img src="../images/konto-windows.jpg" alt="Welcome screen of the Windows app with “Mit Apple anmelden” and “Ohne Anmeldung starten”" width="1600" height="720" loading="lazy"></a>
+          <figcaption>RefSupport for Windows: signing in on first launch.</figcaption>
+        </figure>
+        <p>Signing in with Google is not yet available on Windows. Everything else is on the <a href="windows.html">RefSupport for Windows</a> page.</p>
+
+        <div class="notice">
+          <p><strong>Important:</strong> Use the same Apple Account on all devices so that you see the same matches everywhere.</p>
+        </div>
       </section>
 
       <section aria-labelledby="create-match">
@@ -182,9 +220,9 @@
           <dt>“Coach / Beobachter” (Coach / observer)</dt>
           <dd>For referee observation: match clock, score and observations with category and rating. Continue with <a href="#coaching">step 7</a>.</dd>
           <dt>“Delegierter” (Delegate)</dt>
-          <dd>For technical delegates: squads, event timeline with goals and punishments, checklists and match situations. Continue with <a href="#delegate">step 8</a>.</dd>
+          <dd>For technical delegates: squads, event timeline with goals and punishments, checklists and match situations. Continue with <a href="#delegate">step 9</a>.</dd>
           <dt>“Analyse” (Analysis)</dt>
-          <dd>Opens the match directly in review mode, for example for video analysis after the match. See <a href="#analysis">step 10</a>.</dd>
+          <dd>Opens the match directly in review mode, for example for video analysis after the match. See <a href="#analysis">step 11</a>.</dd>
         </dl>
         <div class="notice">
           <p><strong>Tip:</strong> The prompt appears before a match is opened for the first time, so decide beforehand in which role you are covering the match.</p>
@@ -229,20 +267,68 @@
           <p><strong>Careful with “Zurücksetzen”:</strong> Time, score and the complete log are deleted. This cannot be undone.</p>
         </div>
 
-        <h3 id="observation-sheet">Filling in the observation sheet</h3>
-        <p>After the match, tap <strong>“Bogen ausfüllen”</strong> (Fill in sheet) in the game overview. Header data such as teams, result and referees come from the match; use “Kopfdaten bearbeiten” (Edit header) to add, for example, your name as observer.</p>
-        <ul>
-          <li><strong>Front page:</strong> The criteria A1–A8 and B1–B4 are listed on the left. For every criterion you see a summary of your scenes (correctly or wrongly given/not given, unclear); tapping a number filters the list. Award points with a tap and mark the main defect group and underlying error below. A notice reminds you if defects are missing for low points.</li>
-          <li><strong>Difficult match:</strong> The switch marks the match as difficult. You award any extra point yourself – the app does not recalculate anything.</li>
-          <li><strong>Back page:</strong> Overall impression, strengths and weaknesses (rules-related and personal) and further notes.</li>
-          <li><strong>Completion:</strong> “Bericht erstellen” saves the observer report as an Excel file (.xlsx), “Excel erstellen” saves the scene export with the additional “Beobachtungsbogen” sheet. Copy each text individually and paste it into the online form; then mark the sheet as entered online.</li>
-          <li><strong>Checklist:</strong> In the game overview, tick “Gespräch geführt” (debrief held), “Online eingetragen” (entered online) and “Abgerechnet” (invoiced); the filters at the top show which sheets are still open.</li>
-        </ul>
-        <p>Choose your own logo for the report in “Meine Daten”. On iPhone, open the sheet after the final whistle from the live view or via the context menu in the game list.</p>
+        <p>After the match, continue with the <a href="#observation-sheet">observation sheet in step 8</a>.</p>
+      </section>
+
+      <section aria-labelledby="observation-sheet">
+        <h2 id="observation-sheet">8. Fill in the observation sheet</h2>
+        <p>After a match in coach mode, you fill in the observation sheet directly in RefSupport. Scenes you gave a category during the match are already assigned to the criteria.</p>
+        <figure class="shot guide-shot video-frame">
+          <video controls playsinline preload="none" width="1920" height="1080" poster="../media/refsupport-beobachtungsbogen-poster.jpg">
+            <source src="../media/refsupport-beobachtungsbogen.mp4" type="video/mp4">
+            <a href="../media/refsupport-beobachtungsbogen.mp4">Download video (MP4)</a>
+          </video>
+          <figcaption>Video: observation sheet on iPad (0:43, in German).</figcaption>
+        </figure>
+
+        <h3>Open the sheet and check the header</h3>
+        <ol class="steps">
+          <li>In the match overview, tap <strong>“Bogen ausfüllen”</strong> (Fill in sheet). On iPhone, open the sheet after the final whistle from the live view or via the context menu in the match list.</li>
+          <li>Teams, result and referees come from the match. Use <strong>“Kopfdaten bearbeiten”</strong> (Edit header) to correct them and add, for example, your name as observer.</li>
+        </ol>
+
+        <h3>Front page: award points</h3>
+        <ol class="steps">
+          <li>Choose a criterion: <strong>A1–A8</strong> under “Spielregeln” (rules) or <strong>B1–B4</strong> under “Persönlicher Eindruck” (personal impression). You see a summary of your scenes: correctly or wrongly given/not given, and unclear. Tapping a tile filters the list.</li>
+          <li>Award <strong>points</strong> with a tap. The total score at the top right updates as you go.</li>
+          <li>Mark the main defect group and the underlying error below. A notice reminds you if defects are missing for low points.</li>
+          <li><strong>“Weiter zu …”</strong> (Continue to …) takes you to the next criterion.</li>
+        </ol>
+        <figure class="shot guide-shot">
+          <a href="../images/beobachtungsbogen-ipad.jpg"><img src="../images/beobachtungsbogen-ipad.jpg" alt="Front page of the observation sheet with criteria, scenes, points and total score" width="1600" height="1200" loading="lazy"></a>
+          <figcaption>Front page: criteria on the left, scenes, points and defects on the right.</figcaption>
+        </figure>
+        <p><strong>Difficult match:</strong> The “Schwierige Spielleitung” switch marks the match as difficult. You award any extra point yourself – the app does not recalculate anything.</p>
+
+        <h3>Back page: write your texts</h3>
+        <p>On the back page, you record the character of the match and overall impression, strengths and weaknesses (rules-related and personal) and further notes.</p>
+        <figure class="shot guide-shot">
+          <a href="../images/bogen-rueckseite-ipad.jpg"><img src="../images/bogen-rueckseite-ipad.jpg" alt="Back page of the observation sheet with text fields for strengths, weaknesses and notes" width="1600" height="1200" loading="lazy"></a>
+          <figcaption>Back page: overall impression, strengths, weaknesses and notes.</figcaption>
+        </figure>
+
+        <h3>Completion: report and online form</h3>
+        <ol class="steps">
+          <li><strong>“Bericht erstellen”</strong> (Create report) saves the observer report as an Excel file (.xlsx). <strong>“Excel erstellen”</strong> saves the scene export with the additional “Beobachtungsbogen” sheet. Both work even if something is still open.</li>
+          <li>Copy each text with <strong>“Kopieren”</strong> (Copy) and paste it into the online form.</li>
+          <li>Then tap <strong>“Als online eingetragen markieren”</strong> (Mark as entered online).</li>
+        </ol>
+        <figure class="shot guide-shot">
+          <a href="../images/bogen-abschluss-ipad.jpg"><img src="../images/bogen-abschluss-ipad.jpg" alt="Completion page of the observation sheet with report, Excel export and texts to copy" width="1600" height="1094" loading="lazy"></a>
+          <figcaption>Completion: create the report and copy the texts individually.</figcaption>
+        </figure>
+        <p>Choose the logo for the report in “Meine Daten” under “Logo für den Beobachtungsbogen”.</p>
+
+        <h3>Checklist: what is still open?</h3>
+        <p>In the match overview, tick “Gespräch geführt” (debrief held), “Online eingetragen” (entered online) and “Abgerechnet” (invoiced). The filters at the top show which sheets are open, in progress, finished or entered.</p>
+        <figure class="shot guide-shot">
+          <a href="../images/bogen-checkliste-ipad.jpg"><img src="../images/bogen-checkliste-ipad.jpg" alt="Match overview with sheet status filters and the checklist for the match" width="1600" height="734" loading="lazy"></a>
+          <figcaption>Match overview with filters and checklist.</figcaption>
+        </figure>
       </section>
 
       <section aria-labelledby="delegate">
-        <h2 id="delegate">8. Delegate mode: running a match</h2>
+        <h2 id="delegate">9. Delegate mode: running a match</h2>
         <p class="video-link"><a href="index.html#videos">▶ Video: delegate mode (1:12)</a></p>
 
         <h3>Before the match: record the squads</h3>
@@ -300,7 +386,7 @@
       </section>
 
       <section aria-labelledby="after-match">
-        <h2 id="after-match">9. After the match: reports and expenses</h2>
+        <h2 id="after-match">10. After the match: reports and expenses</h2>
         <p>Go back to “Meine Spiele”. The action menu in your match's row (or a long press on the match, right-click on Mac) gives you all outputs:</p>
         <dl>
           <dt>“Spielprotokoll (PDF)” (Match report)</dt>
@@ -332,7 +418,7 @@
       </section>
 
       <section aria-labelledby="analysis">
-        <h2 id="analysis">10. Analysis and Sportlounge video</h2>
+        <h2 id="analysis">11. Analysis and Sportlounge video</h2>
         <p class="video-link"><a href="index.html#videos">▶ Video: analysis on Mac (0:38)</a></p>
         <p>In the analysis you review your match: you go through the recorded scenes, add comments and, if a Sportlounge video is linked, jump straight to the matching point in the video.</p>
         <ol class="steps">
@@ -359,7 +445,7 @@
       </section>
 
       <section aria-labelledby="sportlounge-upload">
-        <h2 id="sportlounge-upload">11. Upload scenes to Sportlounge</h2>
+        <h2 id="sportlounge-upload">12. Upload scenes to Sportlounge</h2>
         <p>Sportlounge turns your analysis scenes into clips with automatically generated titles and your comments. Upload is available in Sportlounge analysis on iPad and Mac.</p>
         <ol class="steps">
           <li><strong>Prepare the match:</strong> Open the match’s Sportlounge analysis and tap the <strong>cloud with an upward arrow</strong>. You need a Sportlounge link containing a numeric match ID and must be signed in to Sportlounge.</li>
@@ -371,18 +457,18 @@
       </section>
 
       <section aria-labelledby="documents">
-        <h2 id="documents">12. Keep documents available offline</h2>
+        <h2 id="documents">13. Keep documents available offline</h2>
         <p><strong>“Dokumente”</strong> (Documents) in “Meine Spiele” (⇧⌘D on Mac) keeps regulations and your own papers at hand in the arena, even without a network.</p>
         <ul>
           <li><strong>“Standarddokumente”</strong> (Standard documents) are included with the app.</li>
           <li><strong>“Dokument importieren”</strong> (Import document, plus icon) adds your own files and lets you name them. On Mac you can also drag files into the window.</li>
           <li>Your own documents can be renamed, deleted and found through the search field.</li>
-          <li>Your own documents are synced through iCloud like matches; “Dokumente synchronisieren” (Sync documents) triggers the sync.</li>
+          <li>Like matches, your own documents are synced through iCloud; “Dokumente synchronisieren” (Sync documents) triggers the sync.</li>
         </ul>
       </section>
 
       <section aria-labelledby="organise">
-        <h2 id="organise">13. Search, archive and delete matches</h2>
+        <h2 id="organise">14. Search, archive and delete matches</h2>
         <ul>
           <li><strong>Search:</strong> The search field in “Meine Spiele” finds matches by club, arena, referee or date.</li>
           <li><strong>Archive:</strong> Move finished matches out of the active list with “Archivieren” (Archive) in the action menu or by swiping. The <strong>“Aktiv” / “Archiv”</strong> switch changes the view; “Aus Archiv holen” (Restore from archive) brings a match back.</li>
@@ -391,7 +477,7 @@
       </section>
 
       <section aria-labelledby="troubleshooting">
-        <h2 id="troubleshooting">14. If something does not work</h2>
+        <h2 id="troubleshooting">15. If something does not work</h2>
         <div class="faq">
           <details>
             <summary>I see the subscription screen again although I have a subscription.</summary>
@@ -399,7 +485,7 @@
           </details>
           <details>
             <summary>My matches are missing on my second device.</summary>
-            <p>On both devices, check that you are signed in to iCloud and online. Then open “Meine Daten” and tap “Jetzt synchronisieren”. Local content stays on the device even if iCloud is temporarily unavailable.</p>
+            <p>On both devices, check that you are signed in to iCloud with the same Apple Account and are online. Then open “Meine Daten” and tap “Jetzt synchronisieren”. Local content stays on the device even if syncing is temporarily unavailable.</p>
           </details>
           <details>
             <summary>The fixture list does not load.</summary>
