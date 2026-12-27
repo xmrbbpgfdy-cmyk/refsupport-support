@@ -430,7 +430,7 @@ details,
 
 .tab-bar {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: minmax(max-content, 1fr) repeat(4, minmax(0, 1fr));
   gap: 0.4rem;
   padding: 0.35rem;
   background: var(--surface-soft);
@@ -491,7 +491,7 @@ details,
   display: none;
   grid-template-columns: minmax(0, 2.4fr) minmax(0, 1fr);
   gap: clamp(1rem, 3vw, 2rem);
-  align-items: center;
+  align-items: start;
   margin-top: clamp(0.9rem, 2.5vw, 1.5rem);
 }
 
@@ -1270,6 +1270,10 @@ details,
   gap: 0.65rem;
 }
 
+main .faq + h2 {
+  margin-top: 3rem;
+}
+
 details {
   padding: 0;
   box-shadow: var(--shadow-sm);
@@ -1547,6 +1551,11 @@ code {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  /* Fünf Videos: das erste über die ganze Breite, darunter zwei Paare. */
+  .tab-bar label:first-child {
+    grid-column: 1 / -1;
+  }
+
   .cards {
     grid-template-columns: 1fr;
   }
@@ -1590,6 +1599,27 @@ code {
 }
 
 @media (width < 48rem) {
+  /* Zweizeilige Kopfleiste: Beim Scrollen bleibt nur die Menüzeile stehen. */
+  .site-header {
+    top: -3.5rem;
+  }
+
+  html {
+    scroll-padding-top: 4.75rem;
+  }
+
+  .language-nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.75rem;
+    min-height: 2.25rem;
+  }
+
+  .footer-links a {
+    padding-block: 0.6rem;
+  }
+
   .site-nav {
     order: 3;
     width: 100%;
@@ -1639,6 +1669,13 @@ code {
   .button {
     flex: 1 1 100%;
     justify-content: center;
+  }
+}
+
+@media (width < 23.5rem) {
+  .site-nav a {
+    padding-inline: 0.2rem;
+    font-size: clamp(0.72rem, 3.7vw, 0.85rem);
   }
 }
 
