@@ -16,6 +16,11 @@
   --radius-sm: 0.6rem;
   --radius: 1rem;
   --radius-lg: 1.6rem;
+  --ease-out: cubic-bezier(.23,1,.32,1);
+  --ease-in-out: cubic-bezier(.77,0,.175,1);
+  --press: 120ms;
+  --quick: 160ms;
+  --move: 240ms;
   font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   font-synthesis: none;
   -webkit-text-size-adjust: 100%;
@@ -52,7 +57,7 @@ a {
   color: var(--accent);
   text-decoration-thickness: 0.07em;
   text-underline-offset: 0.2em;
-  transition: color 0.15s ease;
+  transition: color var(--quick) var(--ease-out);
 }
 
 a:hover {
@@ -149,7 +154,9 @@ a:hover {
   font-weight: 550;
   text-decoration: none;
   border-radius: 999px;
-  transition: color 0.15s ease, background-color 0.15s ease;
+  transition: color var(--quick) var(--ease-out),
+    background-color var(--quick) var(--ease-out),
+    scale var(--press) var(--ease-out);
 }
 
 .site-nav a:hover,
@@ -303,13 +310,15 @@ dl {
   font-size: 0.98rem;
   font-weight: 650;
   text-decoration: none;
-  transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+  transition: transform var(--quick) var(--ease-out),
+    background-color var(--quick) var(--ease-out),
+    box-shadow var(--quick) var(--ease-out),
+    scale var(--press) var(--ease-out);
 }
 
 .button:hover {
   color: var(--accent-contrast);
   background: var(--accent-strong);
-  transform: translateY(-1px);
 }
 
 .button.secondary {
@@ -347,12 +356,11 @@ details,
   padding: 1.5rem;
   box-shadow: var(--shadow-sm);
   counter-increment: card;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform var(--quick) var(--ease-out), box-shadow var(--quick) var(--ease-out);
 }
 
 .card:hover {
   box-shadow: var(--shadow);
-  transform: translateY(-3px);
 }
 
 .card::before {
@@ -444,7 +452,9 @@ details,
   padding: 0.6rem 0.9rem;
   border-radius: 0.8rem;
   cursor: pointer;
-  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+  transition: background-color var(--quick) var(--ease-out),
+    box-shadow var(--quick) var(--ease-out),
+    scale var(--press) var(--ease-out);
 }
 
 .tab-bar label:hover {
@@ -468,6 +478,42 @@ details,
 #vt-produktvideo:checked ~ .tab-bar label[for="vt-produktvideo"] {
   background: var(--surface);
   box-shadow: var(--shadow-sm);
+}
+
+@supports (anchor-name: --x) {
+  .video-tabs .tab-bar {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .video-tabs .tab-bar::before {
+    content: "";
+    position: absolute;
+    position-anchor: --active-video-tab;
+    z-index: -1;
+    top: anchor(top);
+    left: anchor(left);
+    width: anchor-size(width);
+    height: anchor-size(height);
+    background: var(--surface);
+    border-radius: 0.8rem;
+    box-shadow: var(--shadow-sm);
+    pointer-events: none;
+    transition: top var(--move) var(--ease-in-out),
+      left var(--move) var(--ease-in-out),
+      width var(--move) var(--ease-in-out),
+      height var(--move) var(--ease-in-out);
+  }
+
+  #vt-bogen:checked ~ .tab-bar label[for="vt-bogen"],
+  #vt-coaching:checked ~ .tab-bar label[for="vt-coaching"],
+  #vt-delegierte:checked ~ .tab-bar label[for="vt-delegierte"],
+  #vt-analyse-mac:checked ~ .tab-bar label[for="vt-analyse-mac"],
+  #vt-produktvideo:checked ~ .tab-bar label[for="vt-produktvideo"] {
+    anchor-name: --active-video-tab;
+    background: transparent;
+    box-shadow: none;
+  }
 }
 
 #vt-bogen:checked ~ .tab-bar label[for="vt-bogen"] .tab-name,
@@ -580,6 +626,7 @@ details,
   font-size: 0.9rem;
   font-weight: 650;
   text-decoration: none;
+  transition: color var(--quick) var(--ease-out), scale var(--press) var(--ease-out);
 }
 
 .video-link a:hover {
@@ -612,12 +659,13 @@ details,
   border: 1px solid var(--border);
   border-radius: var(--radius);
   box-shadow: var(--shadow-sm);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition: transform var(--move) var(--ease-out),
+    box-shadow var(--move) var(--ease-out),
+    scale var(--press) var(--ease-out);
 }
 
 .shot a:hover {
   box-shadow: var(--shadow);
-  transform: translateY(-4px);
 }
 
 .shot img {
@@ -983,6 +1031,7 @@ details,
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
+  transition: scale var(--press) var(--ease-out);
 }
 
 .bento-copy {
@@ -1221,7 +1270,9 @@ details,
   line-height: 1.25;
   text-align: center;
   text-decoration: none;
-  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+  transition: background-color var(--quick) var(--ease-out),
+    box-shadow var(--quick) var(--ease-out),
+    scale var(--press) var(--ease-out);
 }
 
 .platform-nav a:hover {
@@ -1277,7 +1328,7 @@ main .faq + h2 {
 details {
   padding: 0;
   box-shadow: var(--shadow-sm);
-  transition: border-color 0.15s ease;
+  transition: border-color var(--quick) var(--ease-out);
 }
 
 details[open] {
@@ -1307,7 +1358,7 @@ details summary::after {
   border-right: 2px solid var(--accent);
   border-bottom: 2px solid var(--accent);
   transform: translateY(-0.15rem) rotate(45deg);
-  transition: transform 0.2s ease;
+  transition: transform var(--quick) var(--ease-out);
   content: "";
 }
 
@@ -1319,6 +1370,25 @@ details > :not(summary) {
   margin: 0;
   padding: 0 1.2rem 1.1rem;
   color: var(--muted);
+}
+
+@supports (interpolate-size: allow-keywords) and (transition-behavior: allow-discrete) {
+  details::details-content {
+    interpolate-size: allow-keywords;
+    block-size: 0;
+    opacity: 0;
+    overflow: clip;
+    transition-property: block-size, opacity, content-visibility;
+    transition-duration: 150ms;
+    transition-timing-function: var(--ease-out);
+    transition-behavior: allow-discrete;
+  }
+
+  details[open]::details-content {
+    block-size: auto;
+    opacity: 1;
+    transition-duration: 220ms;
+  }
 }
 
 dt {
@@ -1697,12 +1767,51 @@ code {
   }
 }
 
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .button:hover {
+    transform: translateY(-1px);
+  }
+
+  .card:hover {
+    transform: translateY(-3px);
+  }
+
+  .shot a:hover {
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .button:active,
+  .tab-bar label:active,
+  .platform-nav a:active,
+  .site-nav a:active,
+  .language-nav a:active,
+  .video-link a:active {
+    scale: .97;
+  }
+
+  .shot a:active {
+    scale: .985;
+  }
+
+  .bento-tile:has(.bento-shot:active) {
+    scale: .985;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 
-  * {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  ::details-content {
+    animation: none !important;
     transition: none !important;
   }
 }
