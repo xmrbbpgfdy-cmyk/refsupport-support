@@ -151,7 +151,7 @@ details p { max-width: 38rem; padding: 0 2.5rem 1.4rem 0; }
 .release .meta { margin: .25rem 0 1rem; color: var(--muted); font-size: 1rem; }
 .release ul { margin: 1rem 0 0; padding-left: 1.2rem; }
 .release li + li { margin-top: .5rem; }
-.mail { display: inline-block; margin-top: .75rem; font-size: clamp(1.3rem, 3.5vw, 2rem); font-weight: 600; letter-spacing: -.015em; }
+.mail { display: inline-flex; align-items: center; min-height: 3rem; margin-top: .4rem; font-size: clamp(1.3rem, 3.5vw, 2rem); font-weight: 600; letter-spacing: -.015em; }
 @media (min-width: 860px) {
   .promise, .split { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
 }
