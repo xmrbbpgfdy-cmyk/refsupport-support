@@ -1,6 +1,8 @@
 # RefSupport Support-Website
 
-Statische, zweisprachige Support- und Rechtstexte für die App RefSupport (Support, Datenschutz, Nutzungsbedingungen, Impressum). Die Website benötigt keinen Build-Schritt, kein JavaScript und keine externen Assets (Screenshots liegen lokal in `images/`) und wird über GitHub Pages ausgeliefert.
+Statische, zweisprachige Support- und Rechtstexte für die App RefSupport (Support, Datenschutz, Nutzungsbedingungen, Impressum). Die Website benötigt keinen Build-Schritt und keine externen Assets (Screenshots liegen lokal in `images/`) und wird über GitHub Pages ausgeliefert.
+
+`motion.js` ergänzt Animationen, die Großansicht der Screenshots und den Knopf zum Kopieren der E-Mail-Adresse. Ohne Skript bleibt alles lesbar und bedienbar.
 
 Kontakt: info@ref-support.de
 
