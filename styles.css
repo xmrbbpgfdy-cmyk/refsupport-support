@@ -438,7 +438,7 @@ details,
 
 .tab-bar {
   display: grid;
-  grid-template-columns: minmax(max-content, 1fr) repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(7, auto);
   gap: 0.4rem;
   padding: 0.35rem;
   background: var(--surface-soft);
@@ -471,11 +471,13 @@ details,
   font-size: 0.8rem;
 }
 
-#vt-bogen:checked ~ .tab-bar label[for="vt-bogen"],
+#vt-produktvideo:checked ~ .tab-bar label[for="vt-produktvideo"],
 #vt-coaching:checked ~ .tab-bar label[for="vt-coaching"],
+#vt-bogen:checked ~ .tab-bar label[for="vt-bogen"],
 #vt-delegierte:checked ~ .tab-bar label[for="vt-delegierte"],
 #vt-analyse-mac:checked ~ .tab-bar label[for="vt-analyse-mac"],
-#vt-produktvideo:checked ~ .tab-bar label[for="vt-produktvideo"] {
+#vt-videoschnitt:checked ~ .tab-bar label[for="vt-videoschnitt"],
+#vt-iphone:checked ~ .tab-bar label[for="vt-iphone"] {
   background: var(--surface);
   box-shadow: var(--shadow-sm);
 }
@@ -505,30 +507,36 @@ details,
       height var(--move) var(--ease-in-out);
   }
 
-  #vt-bogen:checked ~ .tab-bar label[for="vt-bogen"],
-  #vt-coaching:checked ~ .tab-bar label[for="vt-coaching"],
-  #vt-delegierte:checked ~ .tab-bar label[for="vt-delegierte"],
-  #vt-analyse-mac:checked ~ .tab-bar label[for="vt-analyse-mac"],
-  #vt-produktvideo:checked ~ .tab-bar label[for="vt-produktvideo"] {
+  #vt-produktvideo:checked ~ .tab-bar label[for="vt-produktvideo"],
+#vt-coaching:checked ~ .tab-bar label[for="vt-coaching"],
+#vt-bogen:checked ~ .tab-bar label[for="vt-bogen"],
+#vt-delegierte:checked ~ .tab-bar label[for="vt-delegierte"],
+#vt-analyse-mac:checked ~ .tab-bar label[for="vt-analyse-mac"],
+#vt-videoschnitt:checked ~ .tab-bar label[for="vt-videoschnitt"],
+#vt-iphone:checked ~ .tab-bar label[for="vt-iphone"] {
     anchor-name: --active-video-tab;
     background: transparent;
     box-shadow: none;
   }
 }
 
-#vt-bogen:checked ~ .tab-bar label[for="vt-bogen"] .tab-name,
+#vt-produktvideo:checked ~ .tab-bar label[for="vt-produktvideo"] .tab-name,
 #vt-coaching:checked ~ .tab-bar label[for="vt-coaching"] .tab-name,
+#vt-bogen:checked ~ .tab-bar label[for="vt-bogen"] .tab-name,
 #vt-delegierte:checked ~ .tab-bar label[for="vt-delegierte"] .tab-name,
 #vt-analyse-mac:checked ~ .tab-bar label[for="vt-analyse-mac"] .tab-name,
-#vt-produktvideo:checked ~ .tab-bar label[for="vt-produktvideo"] .tab-name {
+#vt-videoschnitt:checked ~ .tab-bar label[for="vt-videoschnitt"] .tab-name,
+#vt-iphone:checked ~ .tab-bar label[for="vt-iphone"] .tab-name {
   color: var(--accent);
 }
 
-#vt-bogen:focus-visible ~ .tab-bar label[for="vt-bogen"],
+#vt-produktvideo:focus-visible ~ .tab-bar label[for="vt-produktvideo"],
 #vt-coaching:focus-visible ~ .tab-bar label[for="vt-coaching"],
+#vt-bogen:focus-visible ~ .tab-bar label[for="vt-bogen"],
 #vt-delegierte:focus-visible ~ .tab-bar label[for="vt-delegierte"],
 #vt-analyse-mac:focus-visible ~ .tab-bar label[for="vt-analyse-mac"],
-#vt-produktvideo:focus-visible ~ .tab-bar label[for="vt-produktvideo"] {
+#vt-videoschnitt:focus-visible ~ .tab-bar label[for="vt-videoschnitt"],
+#vt-iphone:focus-visible ~ .tab-bar label[for="vt-iphone"] {
   outline: 3px solid color-mix(in srgb, var(--accent) 55%, transparent);
   outline-offset: 2px;
 }
@@ -541,11 +549,13 @@ details,
   margin-top: clamp(0.9rem, 2.5vw, 1.5rem);
 }
 
-#vt-bogen:checked ~ .video-panels #vp-bogen,
+#vt-produktvideo:checked ~ .video-panels #vp-produktvideo,
 #vt-coaching:checked ~ .video-panels #vp-coaching,
+#vt-bogen:checked ~ .video-panels #vp-bogen,
 #vt-delegierte:checked ~ .video-panels #vp-delegierte,
 #vt-analyse-mac:checked ~ .video-panels #vp-analyse-mac,
-#vt-produktvideo:checked ~ .video-panels #vp-produktvideo {
+#vt-videoschnitt:checked ~ .video-panels #vp-videoschnitt,
+#vt-iphone:checked ~ .video-panels #vp-iphone {
   display: grid;
 }
 
@@ -1142,6 +1152,21 @@ details,
   }
 }
 
+/* Sieben Reiter in einer Zeile brauchen auf schmaleren Fenstern weniger Rand. */
+@media (52rem < width <= 68rem) {
+  .tab-bar label {
+    padding-inline: 0.55rem;
+  }
+
+  .tab-name {
+    font-size: 0.95rem;
+  }
+
+  .tab-meta {
+    white-space: nowrap;
+  }
+}
+
 @media (max-width: 52rem) {
   .roles,
   .feature,
@@ -1621,7 +1646,7 @@ code {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  /* Fünf Videos: das erste über die ganze Breite, darunter zwei Paare. */
+  /* Sieben Videos: das erste über die ganze Breite, darunter drei Paare. */
   .tab-bar label:first-child {
     grid-column: 1 / -1;
   }

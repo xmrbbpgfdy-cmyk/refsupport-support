@@ -9,6 +9,20 @@
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const canAnimate = typeof Element.prototype.animate === "function";
 
+  /* index.html?video=coaching#videos öffnet direkt den passenden Reiter. */
+  const chosenVideo = new URLSearchParams(window.location.search).get("video");
+  if (chosenVideo) {
+    const tab = document.getElementById(`vt-${chosenVideo}`);
+    if (tab) tab.checked = true;
+  }
+
+  /* Beim Wechsel des Reiters läuft das vorige Video nicht unsichtbar weiter. */
+  document.querySelectorAll('input[name="video-tab"]').forEach((tab) => {
+    tab.addEventListener("change", () => {
+      document.querySelectorAll(".video-panel video").forEach((video) => video.pause());
+    });
+  });
+
   /* Gestaffeltes Einblenden: nur, was beim Laden noch unter dem Bildrand liegt. */
 
   function setUpReveal() {
