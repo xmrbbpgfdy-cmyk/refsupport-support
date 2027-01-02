@@ -63,6 +63,8 @@ a { color: var(--blue); text-underline-offset: .2em; }
 .chapter em { color: var(--mint); font-style: normal; }
 .chapter p { max-width: 27rem; margin-top: 1.25rem; font-size: 1.1875rem; line-height: 1.5; }
 .chapter p.aside { color: var(--line); font-size: 1rem; }
+.store { display: inline-flex; align-items: center; min-height: 3rem; padding: .5rem 1.5rem; border-radius: 999px; color: #fff; background: var(--blue); font-weight: 650; text-decoration: none; }
+.store:hover { background: #2a49bd; }
 
 @media (min-width: 860px) and (min-height: 560px) {
   .js .field { opacity: 1; -webkit-mask-image: linear-gradient(90deg, #0003 38%, #000 58%); mask-image: linear-gradient(90deg, #0003 38%, #000 58%); }
@@ -146,6 +148,7 @@ details p { max-width: 38rem; padding: 0 2.5rem 1.4rem 0; }
   }
 }
 
+.release + .release { margin-top: 3rem; }
 .release h3 { font-size: 1.375rem; line-height: 1.3; letter-spacing: -.015em; }
 .release p, .release ul { max-width: 38rem; }
 .release .meta { margin: .25rem 0 1rem; color: var(--muted); font-size: 1rem; }
